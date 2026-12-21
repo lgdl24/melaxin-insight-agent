@@ -11,9 +11,8 @@ const pct = (v, signed = false) => v == null ? '—' : (signed && v > 0 ? '+' : 
 const time = x => x ? new Date(x).toLocaleString('ko-KR', {timeZone: 'Asia/Seoul'}) + ' KST' : '확인되지 않음';
 const short = x => x ? new Date(x).toLocaleString('ko-KR', {timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false}) : '—';
 const SVG = 'http://www.w3.org/2000/svg';
-const publicSite = location.hostname.endsWith('.github.io'), local = ['127.0.0.1', 'localhost'].includes(location.hostname);
-// On GitHub Pages the latest published data sits in the same repository (user.github.io/repo/ -> raw user/repo/main).
-const RAW = publicSite ? 'https://raw.githubusercontent.com/' + location.hostname.split('.')[0] + '/' + location.pathname.split('/')[1] + '/main/' : '';
+const local = ['127.0.0.1', 'localhost'].includes(location.hostname);
+// The public site is a snapshot built by GitHub Actions, so only the local server is asked for newer data.
 
 function el(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined && text !== null) e.textContent = text; if (cls) e.className = cls; return e; }
 function svg(tag, attrs) { const e = document.createElementNS(SVG, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }
@@ -146,11 +145,11 @@ function countUp(node, to, fixed, signed) {
    site is a published snapshot (only strategy-live.json is refreshed there, by its own scheduled job). */
 async function freshLive(current) {
   if (!local) return null;
-  try { const r = await fetch(local ? '/api/open-market' : RAW + 'live-release.json', {cache: 'no-store'}); if (!r.ok) { r.body?.cancel(); return null; } const d = await r.json(); return d?.origin === 'OPEN_PUBLIC_DATA' && d.published_at > (current?.published_at || '') ? d : null; } catch { return null; }
+  try { const r = await fetch('/api/open-market', {cache: 'no-store'}); if (!r.ok) { r.body?.cancel(); return null; } const d = await r.json(); return d?.origin === 'OPEN_PUBLIC_DATA' && d.published_at > (current?.published_at || '') ? d : null; } catch { return null; }
 }
 async function getJSON(localPath, file) {
   if (!local) return null;
-  try { const r = await fetch(local ? localPath : RAW + file, {cache: 'no-store'}); if (!r.ok) { r.body?.cancel(); return null; } return await r.json(); } catch { return null; }
+  try { const r = await fetch(localPath, {cache: 'no-store'}); if (!r.ok) { r.body?.cancel(); return null; } return await r.json(); } catch { return null; }
 }
 let health = null;
 function header(site) {

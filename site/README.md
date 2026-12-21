@@ -23,7 +23,8 @@
 ## 빌드
 
     cd server && npm run build        # export-site-data.mjs로 BI 마트를 data/bi.json에 쓰고 build.py로 dist/site 생성
-    node export-pages.mjs <Pages 작업 폴더>   # 공개 저장소로 복사
+
+공개 사이트는 main에 푸시하면 `.github/workflows/publish.yml`이 같은 명령으로 빌드해 GitHub Pages에 배포한다.
 
 서체는 페이지에 쓰인 글자만 추린 Pretendard(SIL OFL 1.1)다. 문구를 바꾸면 다시 추린다(fontTools, brotli 필요).
 

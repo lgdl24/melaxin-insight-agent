@@ -1,0 +1,57 @@
+# Publishes the site to GitHub Pages. The daily run first refreshes strategy-live.json from open aggregate
+# APIs (Wikimedia, GDELT). Store pages and reviews are never collected here: they stay on the owner's computer.
+name: Refresh public signals and publish
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 21 * * *'   # 06:17 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Query only public aggregate APIs
+        if: github.event_name != 'push'
+        run: python pipeline/strategy_market.py site/data/strategy-live.json
+      - name: Validate and commit the signals
+        if: github.event_name != 'push'
+        run: |
+          python -c "import json; d=json.load(open('site/data/strategy-live.json')); assert d['origin']=='OPEN_STRATEGY_SIGNALS' and d['scope']=='DR_MELAXIN'; assert all(all(set(r)=={'day','value'} for r in s['rows']) for s in d['series'].values()); print(d['status'],{k:v['status'] for k,v in d['series'].items()})"
+          if ! git diff --quiet -- site/data/strategy-live.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/data/strategy-live.json
+            git commit -m "Refresh public market signal observations"
+            git pull --rebase
+            git push
+          fi
+      - name: Build
+        working-directory: server
+        run: npm run build
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: server/dist/site
+      - id: deploy
+        uses: actions/deploy-pages@v5

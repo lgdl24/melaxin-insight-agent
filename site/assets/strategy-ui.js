@@ -64,7 +64,7 @@ function market(){
  function history(){const v=live.series?.[$('marketSeries').value];$('marketHistoryN').textContent=(v?.rows||[]).length+'일 · 신호 '+Object.keys(live.series||{}).length+'개';table('marketHistory',['날짜','관측값','단위'],(v?.rows||[]).slice().reverse().map(r=>[r.day,num(r.value),v.provider==='GDELT'?'기사 건수':'문서 조회']));}
  $('marketSeries').addEventListener('change',history);
  draw(live);
- const fresh=async()=>{const base=location.hostname.endsWith('.github.io')?'https://raw.githubusercontent.com/'+location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]+'/main/strategy-live.json':'./strategy-live.json';const d=await get(local?'/api/strategy':base);if(d?.origin==='OPEN_STRATEGY_SIGNALS'&&d.scope==='DR_MELAXIN'&&d.checked_at>=live.checked_at)draw(d);};
+ const fresh=async()=>{const d=await get(local?'/api/strategy':'./strategy-live.json');if(d?.origin==='OPEN_STRATEGY_SIGNALS'&&d.scope==='DR_MELAXIN'&&d.checked_at>=live.checked_at)draw(d);};
  fresh();
  if(local)get('/api/strategy/decisions').then(d=>{if(d?.origin==='LOCAL_STRATEGY_DECISIONS'){decisions=Object.fromEntries(d.decisions.map(x=>[x.id,x]));draw(live);}});
 }
