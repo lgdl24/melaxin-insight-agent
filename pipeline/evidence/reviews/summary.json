@@ -1,12 +1,12 @@
 {
  "origin": "OWN_STORE_REVIEWS",
- "generated_at": "2026-12-21T17:01:00.024411+00:00",
+ "generated_at": "2026-12-21T17:19:33.553607+00:00",
  "source": "https://melaxin.com/board/review/4/",
  "store": "닥터멜락신 한국 공식몰 리뷰 게시판",
  "kept": 116,
  "with_text": 116,
- "analysed": 0,
- "waiting": 116,
+ "analysed": 116,
+ "waiting": 0,
  "channels": {
   "store": 66,
   "naverpay": 50
@@ -98,8 +98,102 @@
  ],
  "monitored_kept": 109,
  "monitored_board_total": 19681,
- "sentiments": {},
- "topics": [],
+ "sentiments": {
+  "긍정": 82,
+  "중립": 22,
+  "복합": 9,
+  "부정": 3
+ },
+ "topics": [
+  {
+   "topic": "hydration",
+   "label": "보습·수분",
+   "positive": 20,
+   "negative": 1,
+   "neutral": 0,
+   "mentions": 21
+  },
+  {
+   "topic": "texture",
+   "label": "제형·흡수",
+   "positive": 19,
+   "negative": 2,
+   "neutral": 0,
+   "mentions": 21
+  },
+  {
+   "topic": "irritation",
+   "label": "자극·트러블",
+   "positive": 6,
+   "negative": 0,
+   "neutral": 0,
+   "mentions": 6
+  },
+  {
+   "topic": "efficacy",
+   "label": "효과 체감",
+   "positive": 35,
+   "negative": 7,
+   "neutral": 10,
+   "mentions": 52
+  },
+  {
+   "topic": "scent",
+   "label": "향",
+   "positive": 1,
+   "negative": 0,
+   "neutral": 1,
+   "mentions": 2
+  },
+  {
+   "topic": "packaging",
+   "label": "용기·사용성",
+   "positive": 3,
+   "negative": 0,
+   "neutral": 0,
+   "mentions": 3
+  },
+  {
+   "topic": "value",
+   "label": "가격·용량",
+   "positive": 7,
+   "negative": 4,
+   "neutral": 3,
+   "mentions": 14
+  },
+  {
+   "topic": "repurchase",
+   "label": "재구매·지속 사용",
+   "positive": 39,
+   "negative": 1,
+   "neutral": 5,
+   "mentions": 45
+  },
+  {
+   "topic": "skin_fit",
+   "label": "피부 타입 적합",
+   "positive": 2,
+   "negative": 0,
+   "neutral": 3,
+   "mentions": 5
+  },
+  {
+   "topic": "makeup",
+   "label": "메이크업 궁합",
+   "positive": 2,
+   "negative": 0,
+   "neutral": 0,
+   "mentions": 2
+  },
+  {
+   "topic": "delivery",
+   "label": "배송·포장",
+   "positive": 9,
+   "negative": 0,
+   "neutral": 0,
+   "mentions": 9
+  }
+ ],
  "groups": [
   {
    "product_no": "984",
@@ -113,9 +207,61 @@
     "4": 2
    },
    "star_mean": 4.87,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 15,
+   "sentiments": {
+    "긍정": 13,
+    "중립": 2
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 2
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 4,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 4
+    },
+    {
+     "topic": "irritation",
+     "label": "자극·트러블",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 7,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 7
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 4,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 5
+    }
+   ],
    "queue": 0,
    "first_day": "2024-11-29",
    "last_day": "2026-11-24"
@@ -132,9 +278,69 @@
     "3": 1
    },
    "star_mean": 4.87,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 15,
+   "sentiments": {
+    "중립": 1,
+    "긍정": 14
+   },
+   "topics": [
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 6,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 6
+    },
+    {
+     "topic": "scent",
+     "label": "향",
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 1
+    },
+    {
+     "topic": "packaging",
+     "label": "용기·사용성",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 7,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 7
+    },
+    {
+     "topic": "skin_fit",
+     "label": "피부 타입 적합",
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 1
+    },
+    {
+     "topic": "delivery",
+     "label": "배송·포장",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    }
+   ],
    "queue": 0,
    "first_day": "2024-09-14",
    "last_day": "2026-12-09"
@@ -150,9 +356,85 @@
     "5": 15
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 15,
+   "sentiments": {
+    "긍정": 14,
+    "복합": 1
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 9,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 9
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 2
+    },
+    {
+     "topic": "irritation",
+     "label": "자극·트러블",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 2
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "packaging",
+     "label": "용기·사용성",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 2,
+     "negative": 2,
+     "neutral": 1,
+     "mentions": 5
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 7,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 7
+    },
+    {
+     "topic": "skin_fit",
+     "label": "피부 타입 적합",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 3
+    },
+    {
+     "topic": "makeup",
+     "label": "메이크업 궁합",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2025-03-26",
    "last_day": "2026-03-05"
@@ -168,9 +450,54 @@
     "5": 15
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 15,
+   "sentiments": {
+    "긍정": 13,
+    "중립": 1,
+    "복합": 1
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 2,
+     "negative": 1,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 6,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 6
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 11,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 11
+    }
+   ],
    "queue": 0,
    "first_day": "2025-04-12",
    "last_day": "2026-11-18"
@@ -187,9 +514,54 @@
     "3": 2
    },
    "star_mean": 4.73,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 15,
+   "sentiments": {
+    "복합": 4,
+    "긍정": 7,
+    "중립": 4
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 2,
+     "negative": 1,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 6,
+     "negative": 3,
+     "neutral": 2,
+     "mentions": 11
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 5,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 6
+    }
+   ],
    "queue": 0,
    "first_day": "2025-04-23",
    "last_day": "2026-11-20"
@@ -208,9 +580,71 @@
     "3": 3
    },
    "star_mean": 4.2,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 15,
+   "sentiments": {
+    "중립": 6,
+    "긍정": 7,
+    "복합": 1,
+    "부정": 1
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 2
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 2,
+     "negative": 3,
+     "neutral": 3,
+     "mentions": 8
+    },
+    {
+     "topic": "scent",
+     "label": "향",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 3
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 2
+    },
+    {
+     "topic": "delivery",
+     "label": "배송·포장",
+     "positive": 2,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 2
+    }
+   ],
    "queue": 0,
    "first_day": "2026-11-28",
    "last_day": "2026-12-19"
@@ -229,10 +663,79 @@
     "2": 1
    },
    "star_mean": 4.33,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
-   "queue": 0,
+   "analysed": 15,
+   "sentiments": {
+    "긍정": 9,
+    "부정": 2,
+    "중립": 4
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    },
+    {
+     "topic": "irritation",
+     "label": "자극·트러블",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 1,
+     "negative": 1,
+     "neutral": 4,
+     "mentions": 6
+    },
+    {
+     "topic": "packaging",
+     "label": "용기·사용성",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 1,
+     "negative": 1,
+     "neutral": 2,
+     "mentions": 4
+    },
+    {
+     "topic": "delivery",
+     "label": "배송·포장",
+     "positive": 3,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 3
+    }
+   ],
+   "queue": 1,
    "first_day": "2026-12-08",
    "last_day": "2026-12-20"
   },
@@ -247,9 +750,28 @@
     "5": 2
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 2,
+   "sentiments": {
+    "긍정": 2
+   },
+   "topics": [
+    {
+     "topic": "irritation",
+     "label": "자극·트러블",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-01-14",
    "last_day": "2026-09-04"
@@ -265,9 +787,29 @@
     "5": 2
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 2,
+   "sentiments": {
+    "복합": 1,
+    "중립": 1
+   },
+   "topics": [
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-05-10",
    "last_day": "2026-11-28"
@@ -283,9 +825,20 @@
     "5": 1
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "긍정": 1
+   },
+   "topics": [
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-17",
    "last_day": "2026-12-17"
@@ -301,9 +854,52 @@
     "5": 1
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "긍정": 1
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "texture",
+     "label": "제형·흡수",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "repurchase",
+     "label": "재구매·지속 사용",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "makeup",
+     "label": "메이크업 궁합",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-17",
    "last_day": "2026-12-17"
@@ -319,9 +915,28 @@
     "3": 1
    },
    "star_mean": 3.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "복합": 1
+   },
+   "topics": [
+    {
+     "topic": "hydration",
+     "label": "보습·수분",
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-17",
    "last_day": "2026-12-17"
@@ -337,9 +952,20 @@
     "5": 1
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "중립": 1
+   },
+   "topics": [
+    {
+     "topic": "delivery",
+     "label": "배송·포장",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-18",
    "last_day": "2026-12-18"
@@ -355,9 +981,28 @@
     "3": 1
    },
    "star_mean": 3.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "중립": 1
+   },
+   "topics": [
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 1
+    },
+    {
+     "topic": "value",
+     "label": "가격·용량",
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-18",
    "last_day": "2026-12-18"
@@ -373,9 +1018,28 @@
     "4": 1
    },
    "star_mean": 4.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "중립": 1
+   },
+   "topics": [
+    {
+     "topic": "irritation",
+     "label": "자극·트러블",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    },
+    {
+     "topic": "skin_fit",
+     "label": "피부 타입 적합",
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-20",
    "last_day": "2026-12-20"
@@ -391,9 +1055,20 @@
     "5": 1
    },
    "star_mean": 5.0,
-   "analysed": 0,
-   "sentiments": {},
-   "topics": [],
+   "analysed": 1,
+   "sentiments": {
+    "긍정": 1
+   },
+   "topics": [
+    {
+     "topic": "efficacy",
+     "label": "효과 체감",
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mentions": 1
+    }
+   ],
    "queue": 0,
    "first_day": "2026-12-21",
    "last_day": "2026-12-21"
@@ -412,19 +1087,23 @@
   }
  ],
  "review_queue": {
-  "n": 0,
-  "reasons": {}
+  "n": 1,
+  "reasons": {
+   "별점과 반대 감성": 1
+  }
  },
- "aspects_proposed": 0,
+ "aspects_proposed": 189,
  "aspects_dropped": 0,
  "korean_check": {
-  "low": 0,
-  "low_not_positive": 0,
-  "high": 0,
-  "high_not_negative": 0
+  "low": 2,
+  "low_not_positive": 2,
+  "high": 104,
+  "high_not_negative": 103
  },
- "providers": [],
- "cost_usd": 0.0,
+ "providers": [
+  "claude-cli:haiku"
+ ],
+ "cost_usd": 0.021992,
  "runs": [
   {
    "at": "2026-12-21T17:00:30.768429+00:00",
@@ -434,6 +1113,15 @@
    "analysed": 0,
    "analysis": "LOGIN_NEEDED",
    "cost_usd": 0.0
+  },
+  {
+   "at": "2026-12-21T17:18:30.227932+00:00",
+   "added": 0,
+   "removed": 0,
+   "list_errors": 0,
+   "analysed": 116,
+   "analysis": "OK",
+   "cost_usd": 0.021992
   }
  ]
 }
