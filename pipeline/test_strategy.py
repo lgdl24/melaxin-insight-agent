@@ -4,6 +4,7 @@ from datetime import date,timedelta
 from urllib.error import HTTPError
 from strategy_market import refresh, wiki_rows, news_rows, week_stats
 from import_reviews import evaluate, validate
+import importlib.util
 
 class StrategyTests(unittest.TestCase):
     def test_fails_preserve_last_good_never_fabricate(self):
@@ -57,4 +58,18 @@ class StrategyTests(unittest.TestCase):
             return ([dict(id='1',status='OK',sentiment='긍정',aspects=[],flags=[])],dict(cost_usd=.001))
         d=evaluate(rows,mock);self.assertEqual(d['label_accuracy'],1);self.assertNotIn('Good texture',json.dumps(d))
         with self.assertRaises(ValueError):validate([{**rows[0],'email':'example@example.com'}])
+class SitePage(unittest.TestCase):
+    def test_ingredient_page_follows_newer_daily_signals(self):
+        spec=importlib.util.spec_from_file_location('site_build',Path(__file__).resolve().parent.parent/'site/build.py')
+        build=importlib.util.module_from_spec(spec);spec.loader.exec_module(build)
+        live={'topics':{'A':'가'},'published_at':'2026-12-22T00:00:00','operations':{'wiki/A':{'fetched_at':'2026-12-22T00:00:00'}},
+              'ingredient_daily':[{'topic':'A','day':'2026-12-20','views':10}]}
+        def signals(day): return {'series':{'wiki/A':{'provider':'WIKIMEDIA','target':'A','last_success_at':'2026-12-23T00:00:00','rows':[{'day':'2026-12-20','value':99},{'day':day,'value':14}]}}}
+        self.assertIs(build.with_signals(live,signals('2026-12-19')),live)
+        out=build.with_signals(live,signals('2026-12-21'))
+        self.assertEqual([(r['day'],r['views']) for r in out['ingredient_daily']],[('2026-12-20',10),('2026-12-21',14)])
+        self.assertEqual((out['ingredient_daily'][1]['change_d1'],out['ingredient_daily'][1]['change_d7']),(4,None))
+        self.assertEqual(out['published_at'],'2026-12-23T00:00:00')
+        self.assertEqual(out['operations'],{'wiki/A':{'fetched_at':'2026-12-23T00:00:00'}})
+
 if __name__=='__main__':unittest.main()

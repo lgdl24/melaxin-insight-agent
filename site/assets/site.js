@@ -265,7 +265,7 @@ function trendPage() {
     const thin = own.filter(r => r.review_count == null || r.review_count < 10);
     if (own.length) items.push(note('고객: 리뷰가 적은 상품 ' + thin.length + '개', thin.length ? topic(thin.map(shortName).join(', ')) + ' 표시 리뷰가 10개 미만이거나 없어 평점 해석을 보류합니다. 리뷰 본문 분석 결과는 고객 리뷰 페이지에 있습니다.' : '모든 모니터링 상품의 표시 리뷰가 10개 이상입니다.', thin.length ? 'warn' : ''));
     const out = own.filter(r => !r.in_stock);
-    items.push(note('SCM: 공식몰 재고 표시만 확인 가능', (own.length ? '오늘 닥터멜락신 모니터링 상품 ' + own.length + '개 중 품절 표시 ' + out.length + '개입니다. ' : '') + '실제 재고 수량과 물류 현황은 공개 페이지로 알 수 없어, 사내 재고·주문 데이터를 연결해야 판단할 수 있습니다.', 'warn'));
+    items.push(note('SCM: 공식몰 재고 표시만 확인 가능', (own.length ? own[0].day + ' 관측에서 닥터멜락신 모니터링 상품 ' + own.length + '개 중 품절 표시 ' + out.length + '개입니다. ' : '') + '실제 재고 수량과 물류 현황은 공개 페이지로 알 수 없어, 사내 재고·주문 데이터를 연결해야 판단할 수 있습니다.', 'warn'));
     $('signalList').replaceChildren(...items);
   }
   function render() {

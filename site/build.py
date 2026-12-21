@@ -8,6 +8,7 @@ bi.json comes from `node server/export-site-data.mjs` (verified BI marts of the
 current Airflow release). The open-market release is the latest dbt-checked
 public data; pages also fetch a newer published copy at runtime."""
 import json, re, shutil, sys, tempfile
+from datetime import date, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -30,6 +31,26 @@ REDIRECTS = {'market-archive.html': 'reviews.html',
 
 def esc(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+
+
+def with_signals(live, signals):
+    """The release (collected on the owner's computer) plus newer Wikimedia days from the daily GitHub Actions run.
+
+    Both count the same thing (English Wikipedia, user page views), so the ingredient page can follow the newer one.
+    """
+    views = {(r['topic'], r['day']): r['views'] for r in live['ingredient_daily']}
+    last = max((day for _, day in views), default='')
+    wiki = {s['target']: s for s in signals['series'].values() if s['provider'] == 'WIKIMEDIA' and s['target'] in live['topics']}
+    new = {(t, r['day']): r['value'] for t, s in wiki.items() for r in s['rows'] if r['day'] > last}
+    if not new:
+        return live
+    views.update(new)
+    back = lambda t, day, n: views.get((t, (date.fromisoformat(day) - timedelta(days=n)).isoformat()))
+    rows = [{'topic': t, 'day': day, 'views': v, **{f'change_d{n}': None if back(t, day, n) is None else v - back(t, day, n) for n in (1, 7, 30)}}
+            for (t, day), v in new.items()]
+    at = max(s['last_success_at'] for s in wiki.values() if s['last_success_at'])
+    return {**live, 'ingredient_daily': live['ingredient_daily'] + rows, 'published_at': max(live['published_at'], at),
+            'operations': {**live['operations'], **{f'wiki/{t}': {**live['operations'].get(f'wiki/{t}', {}), 'fetched_at': s['last_success_at']} for t, s in wiki.items() if s['last_success_at']}}}
 
 
 def load(bi_path, release_path):
@@ -61,7 +82,7 @@ def load(bi_path, release_path):
     brief = briefing()
     assert brief is None or (brief['origin'] == 'WEEKLY_BRIEFING' and not keys(brief) & {'text', 'review_text', 'quote', 'writer_name'})
     pick = lambda *keys: {k: bi[k] for k in keys}
-    part = lambda *keys: {k: live.get(k) for k in ('origin', 'run_id', 'published_at', 'operations', 'checks', 'stores', 'topics', 'topic_products', *keys)}
+    part = lambda *keys, src=live: {k: src.get(k) for k in ('origin', 'run_id', 'published_at', 'operations', 'checks', 'stores', 'topics', 'topic_products', *keys)}
     market_ref=json.loads((HERE/'data/market-reference.json').read_text())
     market_live=json.loads((HERE/'data/strategy-live.json').read_text())
     assert market_live['origin']=='OPEN_STRATEGY_SIGNALS'
@@ -69,7 +90,7 @@ def load(bi_path, release_path):
         'market': {'d-market-ref':market_ref,'d-market-live':market_live,'d-live':part('ownstore_daily')},
         'briefing': {'d-site': site, 'd-brief': brief},
         'decisions': {'d-site': site, 'd-dec': decisions(ROOT / 'docs/DECISIONS.md')},
-        'trend': {'d-live': part('ingredient_daily', 'ownstore_daily')},
+        'trend': {'d-live': part('ingredient_daily', 'ownstore_daily', src=with_signals(live, market_live))},
         'competition': {'d-live': part('ownstore_daily')},
         'reviews': {'d-live': part('ownstore_daily'), 'd-site': site, 'd-eval': evaluation, 'd-ins': insights, 'd-recheck': recheck, 'd-own': own},
         'operations': {'d-live': part('focus', 'catalog_products', 'price_daily'), 'd-bi': airflow(pick('ops', 'release'))},
