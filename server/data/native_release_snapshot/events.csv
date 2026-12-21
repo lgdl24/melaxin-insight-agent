@@ -1,0 +1,14 @@
+event_id,event_at_utc,kind,batch,detail
+1,2026-12-07T00:48:04.083+00:00,DISCOVERED,01_baseline,airflow_19cc5faa2d48d080b93655f2
+2,2026-12-07T00:48:25.092+00:00,PUBLISHED,01_baseline,Airflow task quality gate passed; pointer committed
+3,2026-12-07T00:48:25.895+00:00,DISCOVERED,01_baseline,airflow_033adfe4ed0ee00e371cbd14
+4,2026-12-07T00:48:27.002+00:00,SKIPPED_DUPLICATE,01_baseline,existing/stale/conflicting revision
+5,2026-12-07T00:52:00.882+00:00,DISCOVERED,02_same_bytes_new_name,airflow_16155c7f135786daf130e597
+6,2026-12-07T00:52:01.967+00:00,SKIPPED_DUPLICATE,02_same_bytes_new_name,existing/stale/conflicting revision
+7,2026-12-07T00:52:16.275+00:00,DISCOVERED,03_corrupt_transport,airflow_b8d5f2d5eccf7850206fc3d5
+8,2026-12-07T00:52:17.198+00:00,FAILED,03_corrupt_transport,ValueError: checksum mismatch: step3/fixtures/oms.csv
+9,2026-12-07T00:52:31.852+00:00,DISCOVERED,04_bad_business_keys,airflow_b8c7df55c84f4d8d39182302
+10,2026-12-07T00:52:50.429+00:00,FAILED,04_bad_business_keys,RuntimeError: child exit 1; see transform_marts_1.log
+11,2026-12-07T00:52:58.337+00:00,DISCOVERED,05_late_backfill,airflow_7e529b8a1fe089ea1d88fe86
+12,2026-12-07T00:53:02.013+00:00,RETRY_SCHEDULED,05_late_backfill,"TimeoutExpired: Command '['/home/airflow/anua-dbt-venv/bin/python', '-c', 'import time; time.sleep(3)']' timed out after 0.1 seconds"
+13,2026-12-07T00:53:24.552+00:00,PUBLISHED,05_late_backfill,Airflow task quality gate passed; pointer committed

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "mode": "NATIVE_AIRFLOW_DOCKER",
+  "dag_states": [
+    {
+      "scenario": "baseline",
+      "dag_run_id": "scheduled__2026-12-07T00:00:00+00:00",
+      "expected_state": "success",
+      "actual_state": "success"
+    },
+    {
+      "scenario": "duplicate",
+      "dag_run_id": "portfolio_resume_20261207T005158736151_02_same_bytes_new_name",
+      "expected_state": "success",
+      "actual_state": "success"
+    },
+    {
+      "scenario": "corrupt",
+      "dag_run_id": "portfolio_resume_20261207T005214291587_03_corrupt_transport",
+      "expected_state": "failed",
+      "actual_state": "failed"
+    },
+    {
+      "scenario": "bad_keys",
+      "dag_run_id": "portfolio_resume_20261207T005229083244_04_bad_business_keys",
+      "expected_state": "failed",
+      "actual_state": "failed"
+    },
+    {
+      "scenario": "backfill",
+      "dag_run_id": "portfolio_resume_20261207T005256964391_05_late_backfill",
+      "expected_state": "success",
+      "actual_state": "success"
+    }
+  ],
+  "retry_attempts": [
+    "RETRY",
+    "SUCCESS"
+  ],
+  "retry_by_release": {
+    "airflow_19cc5faa2d48d080b93655f2": [
+      "SUCCESS"
+    ],
+    "airflow_7e529b8a1fe089ea1d88fe86": [
+      "RETRY",
+      "SUCCESS"
+    ]
+  },
+  "retry_release_ids": [
+    "airflow_7e529b8a1fe089ea1d88fe86"
+  ],
+  "late_partition": [
+    27000,
+    "LATE",
+    "LATE",
+    "RECONCILED"
+  ],
+  "previous_release_preserved": true,
+  "public_marts_unchanged": 4
+}

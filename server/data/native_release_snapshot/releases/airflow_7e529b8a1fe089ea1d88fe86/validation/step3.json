@@ -1,0 +1,108 @@
+{
+  "model_counts": {
+    "bi.mart_marketing_search": 72,
+    "bi.mart_sales_offer": 11,
+    "bi.mart_scm_observation": 2,
+    "bi.mart_internal_readiness": 84,
+    "bi_fixture.dim_fixture_scope": 8,
+    "bi_fixture.fact_source_coverage": 32,
+    "bi_fixture.fact_sales_daily": 8,
+    "bi_fixture.fact_ads_daily": 8,
+    "bi_fixture.fact_inventory_daily": 8,
+    "bi_fixture.fact_finance_daily": 8,
+    "bi_fixture.mart_commerce_daily": 8,
+    "bi_fixture.mart_quality_issues": 6,
+    "bi_fixture.mart_channel_daily": 4
+  },
+  "public_refreshed_7d": [
+    {
+      "group_id": "anua_serum_generic",
+      "window_days": 7,
+      "change_pct": 12.05044074811048
+    },
+    {
+      "group_id": "serum_broad",
+      "window_days": 7,
+      "change_pct": 1.3740421192503405
+    },
+    {
+      "group_id": "serum_strict",
+      "window_days": 7,
+      "change_pct": -51.989420611375415
+    },
+    {
+      "group_id": "suzy_serum",
+      "window_days": 7,
+      "change_pct": -30.870276154717736
+    }
+  ],
+  "public_incomplete_7d_rows": 18,
+  "fixture_origin": "SYNTHETIC_FIXTURE; partial sums only for raw reconciliation",
+  "fixture_observed_only_sums": {
+    "observed_sales_sum": 189000,
+    "usable_oms_partitions": 8,
+    "observed_net_units": 21,
+    "observed_ads_spend": 42000,
+    "usable_ads_partitions": 8,
+    "reconciled_partitions": 7
+  },
+  "fixture_raw_totals": {
+    "net_sales_krw": 189000,
+    "net_units": 21,
+    "spend_krw": 42000
+  },
+  "fanout_case_fixture": {
+    "safe": {
+      "net_sales_krw": 27000,
+      "net_units": 3,
+      "order_line_count": 2,
+      "spend_krw": 6000,
+      "available_qty": 24,
+      "contribution_proxy_krw": 3300
+    },
+    "unsafe": {
+      "joined_rows": 16,
+      "unsafe_net_sales_krw": 216000
+    },
+    "inflation_factor": 8.0
+  },
+  "receipt_status_counts": [
+    {
+      "delivery_status": "LATE",
+      "partitions": 3
+    },
+    {
+      "delivery_status": "MISSING",
+      "partitions": 2
+    },
+    {
+      "delivery_status": "ON_TIME",
+      "partitions": 27
+    }
+  ],
+  "quality_issue_counts": [
+    {
+      "severity": "BLOCK",
+      "issue_code": "INCOMPLETE_WAREHOUSES",
+      "issues": 1
+    },
+    {
+      "severity": "BLOCK",
+      "issue_code": "MISSING",
+      "issues": 2
+    },
+    {
+      "severity": "WARN",
+      "issue_code": "LATE",
+      "issues": 3
+    }
+  ],
+  "status": "PASS",
+  "dbt_status_counts": {
+    "success": 13,
+    "pass": 15
+  },
+  "fixture_revision": 2,
+  "as_of_kst": "2026-12-07 09:00:00",
+  "stage2_db_sha256": "908d632c1492e1e7bd55955d166cad798b54493b8a531ffd969aa8c7e6554567"
+}

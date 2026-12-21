@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "fixture_revision": 2,
+  "stage1_source_versions": 15,
+  "repeated_ingest_new_versions": 0,
+  "mart_duplicate_grains": 0,
+  "fixture_mart_rows": 8,
+  "public_marketing_rows": 72,
+  "late_partition": [
+    27000,
+    "LATE",
+    "LATE",
+    "RECONCILED"
+  ],
+  "stage2_dbt_status": {
+    "success": 17,
+    "pass": 36
+  },
+  "stage3_dbt_status": {
+    "success": 13,
+    "pass": 15
+  }
+}

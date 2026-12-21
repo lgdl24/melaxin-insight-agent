@@ -1,0 +1,12 @@
+[
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "fileloc": "/opt/anua/step4/dags/anua_replay_dag.py",
+    "owners": [
+      "airflow"
+    ],
+    "is_paused": "False",
+    "bundle_name": "dags-folder",
+    "bundle_version": null
+  }
+]

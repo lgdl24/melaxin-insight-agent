@@ -1,0 +1,392 @@
+{
+  "status": "PASS",
+  "baseline_matched_rows": 6588,
+  "baseline_max_error": 0.0,
+  "snapshot_selected_rows": {
+    "refreshed_1206": 6642,
+    "archived_1203": 6588
+  },
+  "decomp_overlap_rows": 1830,
+  "decomp_overlap_max_raw_index_difference": 0.0,
+  "decomp_overlap_changed_rows": 0,
+  "seven_day_coverage": [
+    {
+      "snapshot_id": "archived_1203",
+      "comparable_groups": 0,
+      "incomplete_groups": 18
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "comparable_groups": 18,
+      "incomplete_groups": 0
+    }
+  ],
+  "all_batch_overlap": [
+    {
+      "source_id": "broad",
+      "overlap_rows": 1464,
+      "changed_rows": 0,
+      "max_index_difference": 0.0
+    },
+    {
+      "source_id": "comparators",
+      "overlap_rows": 1830,
+      "changed_rows": 0,
+      "max_index_difference": 0.0
+    },
+    {
+      "source_id": "decomp",
+      "overlap_rows": 1830,
+      "changed_rows": 0,
+      "max_index_difference": 0.0
+    },
+    {
+      "source_id": "extension",
+      "overlap_rows": 1830,
+      "changed_rows": 0,
+      "max_index_difference": 0.0
+    },
+    {
+      "source_id": "strict",
+      "overlap_rows": 1830,
+      "changed_rows": 0,
+      "max_index_difference": 0.0
+    }
+  ],
+  "event_metrics": [
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "anua_serum_generic",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 67.90464999999999,
+      "dec_avg": 74.68588,
+      "change_pct": 9.986400047713984,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "goodal_serum",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 6.2915675,
+      "dec_avg": 9.885435,
+      "change_pct": 57.121973180769324,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "serum_broad",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 83.67516499999999,
+      "dec_avg": 82.6589025,
+      "change_pct": -1.2145330098841112,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "serum_strict",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 11.1419,
+      "dec_avg": 5.460085,
+      "change_pct": -50.995027778027094,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "suzy_serum",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 4.6285975,
+      "dec_avg": 2.51293,
+      "change_pct": -45.7086082771293,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "anua_serum_generic",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 4,
+      "sep_avg": 59.44989428571427,
+      "dec_avg": null,
+      "change_pct": null,
+      "comparison_status": "INCOMPLETE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "goodal_serum",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 4,
+      "sep_avg": 5.759681428571428,
+      "dec_avg": null,
+      "change_pct": null,
+      "comparison_status": "INCOMPLETE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "serum_broad",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 4,
+      "sep_avg": 72.61640571428572,
+      "dec_avg": null,
+      "change_pct": null,
+      "comparison_status": "INCOMPLETE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "serum_strict",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 4,
+      "sep_avg": 9.951425714285714,
+      "dec_avg": null,
+      "change_pct": null,
+      "comparison_status": "INCOMPLETE"
+    },
+    {
+      "snapshot_id": "archived_1203",
+      "group_id": "suzy_serum",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 4,
+      "sep_avg": 3.215071428571428,
+      "dec_avg": null,
+      "change_pct": null,
+      "comparison_status": "INCOMPLETE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "anua_serum_generic",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 67.90464999999999,
+      "dec_avg": 74.68588,
+      "change_pct": 9.986400047713984,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "goodal_serum",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 6.2915675,
+      "dec_avg": 9.885435,
+      "change_pct": 57.121973180769324,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "serum_broad",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 83.67516499999999,
+      "dec_avg": 82.6589025,
+      "change_pct": -1.2145330098841112,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "serum_strict",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 11.1419,
+      "dec_avg": 5.460085,
+      "change_pct": -50.995027778027094,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "suzy_serum",
+      "window_days": 4,
+      "sep_observed_days": 4,
+      "dec_observed_days": 4,
+      "sep_avg": 4.6285975,
+      "dec_avg": 2.51293,
+      "change_pct": -45.7086082771293,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "anua_serum_generic",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 7,
+      "sep_avg": 59.44989428571427,
+      "dec_avg": 66.61386857142858,
+      "change_pct": 12.05044074811048,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "goodal_serum",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 7,
+      "sep_avg": 5.759681428571428,
+      "dec_avg": 8.747751428571428,
+      "change_pct": 51.87908458230703,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "serum_broad",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 7,
+      "sep_avg": 72.61640571428572,
+      "dec_avg": 73.61418571428571,
+      "change_pct": 1.3740421192503405,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "serum_strict",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 7,
+      "sep_avg": 9.951425714285714,
+      "dec_avg": 4.777737142857143,
+      "change_pct": -51.989420611375415,
+      "comparison_status": "COMPARABLE"
+    },
+    {
+      "snapshot_id": "refreshed_1206",
+      "group_id": "suzy_serum",
+      "window_days": 7,
+      "sep_observed_days": 7,
+      "dec_observed_days": 7,
+      "sep_avg": 3.215071428571428,
+      "dec_avg": 2.2225699999999997,
+      "change_pct": -30.870276154717736,
+      "comparison_status": "COMPARABLE"
+    }
+  ],
+  "offer_unique_count": 11,
+  "offer_source_observations": 12,
+  "unknown_quantity_offers": [
+    {
+      "offer_id": "DEC26_MEDIHEAL_SERUM",
+      "price": 22900,
+      "status": "VOLUME_UNKNOWN"
+    },
+    {
+      "offer_id": "DEC26_WELLAGE_AMPOULE",
+      "price": 30900,
+      "status": "VOLUME_UNKNOWN"
+    }
+  ],
+  "shipment_observations": [
+    [
+      "O08",
+      "2026-12-08"
+    ],
+    [
+      "O09",
+      "2026-12-04"
+    ]
+  ],
+  "model_counts": {
+    "bridge_event_day": 35,
+    "dim_event": 5,
+    "dim_offer": 11,
+    "dim_product": 8,
+    "dim_search_selection": 36,
+    "fact_availability_observation": 9,
+    "fact_offer_observation": 12,
+    "fact_search_daily": 13230,
+    "mart_event_search_window": 360,
+    "mart_offer_comparison": 11,
+    "mart_sep_dec_comparison": 72,
+    "offer_mapping": 12,
+    "offer_mapping_issues": 0,
+    "product_mapping": 8,
+    "stg_evidence": 84,
+    "stg_offer": 12,
+    "stg_search": 17640
+  },
+  "fresh_ingest": {
+    "run_id": 3,
+    "new_versions": 5,
+    "reused_versions": 10
+  },
+  "dbt_status_counts": {
+    "success": 17,
+    "pass": 36
+  },
+  "fresh_sources": [
+    {
+      "source_id": "broad",
+      "file": "naver_search_trend_20251202_20261205.xlsx",
+      "sha256": "10892a2f80f2813efd368df560be81c9149eee6124b63a5f13fab0041f4ef0b5",
+      "retrieved_kst": "2026-12-06",
+      "period": [
+        "2025-12-02",
+        "2026-12-05"
+      ],
+      "hash_key": "N_5852ccc5838fc1031d9ae3d91b7b937c"
+    },
+    {
+      "source_id": "strict",
+      "file": "naver_strict_20251202_20261205.xlsx",
+      "sha256": "0f7b663a25f5a3722040ece9bf0810ad2c346e26c40b2068b737570cde1c33be",
+      "retrieved_kst": "2026-12-06",
+      "period": [
+        "2025-12-02",
+        "2026-12-05"
+      ],
+      "hash_key": "N_5ca0f0f8c4af7cef9726062a451b183d"
+    },
+    {
+      "source_id": "comparators",
+      "file": "naver_comparators_20251202_20261205.xlsx",
+      "sha256": "ad4ef1c774cda297ac9bd7d35c5e1065929383442dda16bb6b25009b8652a0f4",
+      "retrieved_kst": "2026-12-06",
+      "period": [
+        "2025-12-02",
+        "2026-12-05"
+      ],
+      "hash_key": "N_780bbe45c63a93c2800222aeb9798332"
+    },
+    {
+      "source_id": "extension",
+      "file": "naver_competitor_extension_20251202_20261205.xlsx",
+      "sha256": "faddf5da61113e686db93f9e7fddc32461d648fb0b3521e14545991256f7e6cd",
+      "retrieved_kst": "2026-12-06",
+      "period": [
+        "2025-12-02",
+        "2026-12-05"
+      ],
+      "hash_key": "N_40d4eca0d1b106f2bc8209aa76ce2783"
+    },
+    {
+      "source_id": "decomp",
+      "file": "naver_keyword_decomposition_20251202_20261205.xlsx",
+      "sha256": "b17d7718e5ffee40799d7976bba108cc09f0ee6b4bad015498a20e1c4d8fa9bb",
+      "retrieved_kst": "2026-12-06",
+      "period": [
+        "2025-12-02",
+        "2026-12-05"
+      ],
+      "hash_key": "N_62027c0dffe0536e66d6213882dde9d7"
+    }
+  ],
+  "notes": [
+    "All five query batches were refreshed; 18 selected groups end on 2026-12-05.",
+    "Each group is selected at the source-version level. No cross-period index pooling.",
+    "Public displayed prices and delivery announcements are observations, not paid prices or inventory."
+  ]
+}

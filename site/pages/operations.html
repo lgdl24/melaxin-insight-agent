@@ -1,0 +1,47 @@
+<header class="head">
+  <h1>수집부터 발행까지 검사를 거쳐야 나갑니다</h1>
+  <p class="lede">최신화할 때마다 공개 원천을 모으고 dbt 품질 검사를 통과해야 발행합니다. 통과하지 못한 실행은 발행하지 않고 직전 결과를 유지합니다. 아래 Airflow 기록은 같은 발행 규칙을 이전 단계(2026-12-07)의 입력 데이터로 Docker 위에서 장애 시나리오를 넣어 시험한 것이며, 지금 매일 도는 실행이 아닙니다.</p>
+  <dl class="figs" id="opsFigs"></dl>
+  <ul class="jump" aria-label="이 페이지의 섹션">
+    <li><a href="#sources">공개 데이터 수집</a></li>
+    <li><a href="#coverage">후보 원천 점검</a></li>
+    <li><a href="#airflow">Airflow 시험 이력</a></li>
+    <li><a href="#recovery">장애 복구 시험</a></li>
+  </ul>
+</header>
+
+<section class="sec" id="sources" aria-labelledby="h-sources">
+  <div class="sec-head"><h2 id="h-sources">공개 데이터 수집 상태</h2><span class="st real">실제 실행 기록</span><div class="tools"><button class="ghost" type="button" data-copy="sources">링크 복사</button></div></div>
+  <p class="sub" id="sourceNote"></p>
+  <div class="health" id="sourceHealth"></div>
+  <div id="sourceIssues"></div>
+  <details class="fold"><summary>원천별 수집 기록 표 <span class="n" data-n="sourceOps"></span></summary><div class="body"><div class="scroll"><table id="sourceOps"></table></div></div></details>
+</section>
+
+<section class="sec" id="coverage" aria-labelledby="h-coverage">
+  <div class="sec-head"><h2 id="h-coverage">후보 원천 커버리지 점검</h2><span class="st real">실제 실행 기록</span><div class="tools"><button class="ghost" type="button" data-copy="coverage">링크 복사</button></div></div>
+  <p class="sub">가격 비교에 쓸 수 있는지 확인한 공개 원천입니다. 기록이 없는 것은 가격이 0원이라는 뜻이 아니라 그 원천에 데이터가 없다는 뜻입니다.</p>
+  <div class="scroll"><table id="coverageTable"></table></div>
+</section>
+
+<section class="sec" id="airflow" aria-labelledby="h-airflow">
+  <div class="sec-head"><h2 id="h-airflow">Airflow 시험 이력과 장애 복구</h2><span class="st real">이전 단계 실측</span><div class="tools"><button class="ghost" type="button" data-copy="airflow">링크 복사</button></div></div>
+  <p class="sub">2026-12-07에 이전 단계 입력 데이터로 돌린 기록입니다. 실행을 고르면 7개 태스크의 상태와 시도 기록을 봅니다. 오류를 일부러 넣은 실행은 품질 검사에서 막히고 이전 릴리스가 유지됩니다.</p>
+  <div class="seg" id="afSeg" aria-label="Airflow 시험 고르기"><span class="thumb"></span><button type="button" data-v="af-runs" aria-selected="true">실행 이력</button><button type="button" data-v="recovery" aria-selected="false">장애 복구 시험<span class="n" id="nRecovery"></span></button></div>
+  <div id="af-runs" class="af-panel">
+    <div class="cols rev">
+      <div><div class="seg" id="statusSeg" role="tablist" aria-label="실행 상태"><span class="thumb"></span></div><div class="runs" id="runList" style="margin-top:12px"></div></div>
+      <div>
+        <h3 id="runTitle"></h3><p class="fine" id="runDetail"></p>
+        <div class="flow" id="taskFlow"></div>
+        <div id="runFailures"></div>
+        <div class="scroll"><table id="attempts"></table></div>
+      </div>
+    </div>
+  </div>
+  <div id="recovery" class="af-panel" hidden>
+    <p class="sub">정상, 중복 파일, 손상 파일, 늦게 도착한 파일 시나리오를 Docker 위 Airflow에서 실제로 돌려 기대한 상태로 끝나는지 확인했습니다.</p>
+    <div class="scroll"><table id="recoveryTable"></table></div>
+    <div id="recoveryNote"></div>
+  </div>
+</section>

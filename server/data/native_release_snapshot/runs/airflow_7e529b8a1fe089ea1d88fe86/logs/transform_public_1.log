@@ -1,0 +1,2 @@
+COMMAND: ['/home/airflow/anua-dbt-venv/bin/python', '-c', 'import time; time.sleep(3)']
+TimeoutExpired: Command '['/home/airflow/anua-dbt-venv/bin/python', '-c', 'import time; time.sleep(3)']' timed out after 0.1 seconds

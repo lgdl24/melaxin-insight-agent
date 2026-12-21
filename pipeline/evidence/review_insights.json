@@ -1,0 +1,1187 @@
+{
+  "generated_at": "2026-12-09T11:46:24+00:00",
+  "origin": "LICENSED_HISTORICAL_SAMPLE",
+  "dataset": {
+    "source": "https://huggingface.co/datasets/happyendpoint/sephora-us-product-reviews",
+    "provider": "Happy Endpoint / Sephora US",
+    "edition": "November 2026",
+    "sha256": "fe873d0fb472083dbd7b1fe2c71b3b186a4a005728ddd200342c1ac787a78038",
+    "dates": [
+      "2015-05-20",
+      "2026-09-28"
+    ],
+    "terms": "집계만 공개합니다. 리뷰 원문과 인용은 이 파일에 없습니다."
+  },
+  "provider": "claude-cli:haiku",
+  "models": [
+    "claude-haiku-5-5"
+  ],
+  "n": 400,
+  "ok": 400,
+  "failed": 0,
+  "skipped": 0,
+  "aspects_proposed": 1015,
+  "aspects_dropped": 1,
+  "review_queue": {
+    "n": 7,
+    "reasons": {
+      "별점과 반대 감성": 6,
+      "원문에 없는 인용": 1
+    }
+  },
+  "cost_usd": 0.088948,
+  "wall_seconds": 156.38,
+  "sentiments": {
+    "긍정": 227,
+    "부정": 101,
+    "복합": 65,
+    "중립": 7
+  },
+  "topics": [
+    {
+      "topic": "hydration",
+      "label": "보습·수분",
+      "positive": 86,
+      "negative": 20,
+      "neutral": 2,
+      "mentions": 108
+    },
+    {
+      "topic": "texture",
+      "label": "제형·흡수",
+      "positive": 89,
+      "negative": 18,
+      "neutral": 5,
+      "mentions": 112
+    },
+    {
+      "topic": "irritation",
+      "label": "자극·트러블",
+      "positive": 69,
+      "negative": 57,
+      "neutral": 1,
+      "mentions": 127
+    },
+    {
+      "topic": "efficacy",
+      "label": "효과 체감",
+      "positive": 209,
+      "negative": 51,
+      "neutral": 15,
+      "mentions": 275
+    },
+    {
+      "topic": "scent",
+      "label": "향",
+      "positive": 29,
+      "negative": 28,
+      "neutral": 3,
+      "mentions": 60
+    },
+    {
+      "topic": "packaging",
+      "label": "용기·사용성",
+      "positive": 16,
+      "negative": 8,
+      "neutral": 3,
+      "mentions": 27
+    },
+    {
+      "topic": "value",
+      "label": "가격·용량",
+      "positive": 33,
+      "negative": 54,
+      "neutral": 4,
+      "mentions": 91
+    },
+    {
+      "topic": "repurchase",
+      "label": "재구매·지속 사용",
+      "positive": 77,
+      "negative": 24,
+      "neutral": 5,
+      "mentions": 106
+    },
+    {
+      "topic": "skin_fit",
+      "label": "피부 타입 적합",
+      "positive": 31,
+      "negative": 13,
+      "neutral": 6,
+      "mentions": 50
+    },
+    {
+      "topic": "makeup",
+      "label": "메이크업 궁합",
+      "positive": 22,
+      "negative": 3,
+      "neutral": 5,
+      "mentions": 30
+    },
+    {
+      "topic": "delivery",
+      "label": "배송·포장",
+      "positive": 0,
+      "negative": 1,
+      "neutral": 1,
+      "mentions": 2
+    }
+  ],
+  "groups": [
+    {
+      "product": "P122876",
+      "brand": "CLINIQUE",
+      "name": "Clarifying Face Lotion 4 Toner for Gentle Exfoliation of Oily Skin",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "긍정": 32,
+        "부정": 8,
+        "복합": 9,
+        "중립": 1
+      },
+      "stars": {
+        "4~5점": 41,
+        "1~2점": 6,
+        "3점": 3
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 0,
+          "ok": 0,
+          "failed": 0,
+          "sentiments": {},
+          "stars": {}
+        },
+        "not_incentivized": {
+          "n": 1,
+          "ok": 1,
+          "failed": 0,
+          "sentiments": {
+            "부정": 1
+          },
+          "stars": {
+            "1~2점": 1
+          }
+        }
+      },
+      "incentive_unknown": 49,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 3,
+          "negative": 5,
+          "neutral": 0,
+          "mentions": 8
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 8,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 8
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 5,
+          "negative": 5,
+          "neutral": 0,
+          "mentions": 10
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 34,
+          "negative": 3,
+          "neutral": 1,
+          "mentions": 38
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 0,
+          "negative": 12,
+          "neutral": 0,
+          "mentions": 12
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 7
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 17,
+          "negative": 4,
+          "neutral": 0,
+          "mentions": 21
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 10,
+          "negative": 0,
+          "neutral": 5,
+          "mentions": 15
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 1
+        }
+      ],
+      "review": 0
+    },
+    {
+      "product": "P421432",
+      "brand": "Murad",
+      "name": "Rapid Relief Acne Spot Treatment",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "긍정": 28,
+        "복합": 10,
+        "부정": 12
+      },
+      "stars": {
+        "4~5점": 37,
+        "1~2점": 11,
+        "3점": 2
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 1,
+          "ok": 1,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 1
+          },
+          "stars": {
+            "4~5점": 1
+          }
+        },
+        "not_incentivized": {
+          "n": 39,
+          "ok": 39,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 22,
+            "복합": 7,
+            "부정": 10
+          },
+          "stars": {
+            "4~5점": 28,
+            "1~2점": 9,
+            "3점": 2
+          }
+        }
+      },
+      "incentive_unknown": 10,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 1,
+          "negative": 5,
+          "neutral": 1,
+          "mentions": 7
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 1
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 3,
+          "negative": 13,
+          "neutral": 0,
+          "mentions": 16
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 36,
+          "negative": 8,
+          "neutral": 0,
+          "mentions": 44
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 1,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 4
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 0,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 3
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 3,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 6
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 8,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 10
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 2,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 3
+        }
+      ],
+      "review": 0
+    },
+    {
+      "product": "P525800",
+      "brand": "point of view.",
+      "name": "snatch it face ampoule serum with pdrn and peptides",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "긍정": 41,
+        "복합": 3,
+        "부정": 6
+      },
+      "stars": {
+        "4~5점": 43,
+        "3점": 3,
+        "1~2점": 4
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 35,
+          "ok": 35,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 32,
+            "복합": 3
+          },
+          "stars": {
+            "4~5점": 33,
+            "3점": 2
+          }
+        },
+        "not_incentivized": {
+          "n": 14,
+          "ok": 14,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 9,
+            "부정": 5
+          },
+          "stars": {
+            "4~5점": 10,
+            "3점": 1,
+            "1~2점": 3
+          }
+        }
+      },
+      "incentive_unknown": 1,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 28,
+          "negative": 1,
+          "neutral": 1,
+          "mentions": 30
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 28,
+          "negative": 1,
+          "neutral": 1,
+          "mentions": 30
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 5,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 6
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 26,
+          "negative": 2,
+          "neutral": 1,
+          "mentions": 29
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 3,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 4
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 7
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 1,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 4
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 10,
+          "negative": 0,
+          "neutral": 1,
+          "mentions": 11
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 7
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 9,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 9
+        },
+        {
+          "topic": "delivery",
+          "label": "배송·포장",
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "mentions": 1
+        }
+      ],
+      "review": 1
+    },
+    {
+      "product": "P450633",
+      "brand": "Sulwhasoo",
+      "name": "Gentle Cleansing Oil Makeup Remover",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "복합": 4,
+        "긍정": 42,
+        "부정": 4
+      },
+      "stars": {
+        "4~5점": 44,
+        "1~2점": 5,
+        "3점": 1
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 29,
+          "ok": 29,
+          "failed": 0,
+          "sentiments": {
+            "복합": 1,
+            "긍정": 28
+          },
+          "stars": {
+            "4~5점": 29
+          }
+        },
+        "not_incentivized": {
+          "n": 17,
+          "ok": 17,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 11,
+            "복합": 3,
+            "부정": 3
+          },
+          "stars": {
+            "4~5점": 12,
+            "1~2점": 4,
+            "3점": 1
+          }
+        }
+      },
+      "incentive_unknown": 4,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 16,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 17
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 19,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 20
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 17,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 19
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 42,
+          "negative": 3,
+          "neutral": 1,
+          "mentions": 46
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 15,
+          "negative": 0,
+          "neutral": 2,
+          "mentions": 17
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 4,
+          "negative": 0,
+          "neutral": 2,
+          "mentions": 6
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 9,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 12
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 13,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 14
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 6,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 7
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 2
+        },
+        {
+          "topic": "delivery",
+          "label": "배송·포장",
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 1
+        }
+      ],
+      "review": 0
+    },
+    {
+      "product": "P418346",
+      "brand": "Sunday Riley",
+      "name": "C.E.O. 15% Vitamin C Brightening Serum",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "긍정": 18,
+        "중립": 2,
+        "복합": 9,
+        "부정": 21
+      },
+      "stars": {
+        "4~5점": 25,
+        "3점": 3,
+        "1~2점": 22
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 6,
+          "ok": 6,
+          "failed": 0,
+          "sentiments": {
+            "중립": 1,
+            "긍정": 4,
+            "부정": 1
+          },
+          "stars": {
+            "4~5점": 5,
+            "1~2점": 1
+          }
+        },
+        "not_incentivized": {
+          "n": 33,
+          "ok": 33,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 12,
+            "복합": 7,
+            "부정": 13,
+            "중립": 1
+          },
+          "stars": {
+            "4~5점": 16,
+            "3점": 2,
+            "1~2점": 15
+          }
+        }
+      },
+      "incentive_unknown": 11,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 5,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 6
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 10,
+          "negative": 4,
+          "neutral": 1,
+          "mentions": 15
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 6,
+          "negative": 10,
+          "neutral": 0,
+          "mentions": 16
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 19,
+          "negative": 4,
+          "neutral": 8,
+          "mentions": 31
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 8,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 10
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 1,
+          "negative": 3,
+          "neutral": 1,
+          "mentions": 5
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 2,
+          "negative": 18,
+          "neutral": 3,
+          "mentions": 23
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 11,
+          "negative": 7,
+          "neutral": 1,
+          "mentions": 19
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 1,
+          "negative": 3,
+          "neutral": 1,
+          "mentions": 5
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 3,
+          "negative": 0,
+          "neutral": 2,
+          "mentions": 5
+        }
+      ],
+      "review": 3
+    },
+    {
+      "product": "P514617",
+      "brand": "Tatcha",
+      "name": "The Brightening Eye Cream with Vitamin-C for Dark Circles",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "부정": 25,
+        "복합": 9,
+        "긍정": 15,
+        "중립": 1
+      },
+      "stars": {
+        "1~2점": 28,
+        "3점": 7,
+        "4~5점": 15
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 3,
+          "ok": 3,
+          "failed": 0,
+          "sentiments": {
+            "부정": 2,
+            "긍정": 1
+          },
+          "stars": {
+            "3점": 1,
+            "1~2점": 1,
+            "4~5점": 1
+          }
+        },
+        "not_incentivized": {
+          "n": 42,
+          "ok": 42,
+          "failed": 0,
+          "sentiments": {
+            "부정": 21,
+            "복합": 7,
+            "긍정": 13,
+            "중립": 1
+          },
+          "stars": {
+            "1~2점": 25,
+            "3점": 4,
+            "4~5점": 13
+          }
+        }
+      },
+      "incentive_unknown": 5,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 10,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 12
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 5,
+          "negative": 4,
+          "neutral": 0,
+          "mentions": 9
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 3,
+          "negative": 12,
+          "neutral": 0,
+          "mentions": 15
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 15,
+          "negative": 19,
+          "neutral": 1,
+          "mentions": 35
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 1,
+          "negative": 9,
+          "neutral": 1,
+          "mentions": 11
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 1
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 4,
+          "negative": 9,
+          "neutral": 1,
+          "mentions": 14
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 2,
+          "negative": 3,
+          "neutral": 2,
+          "mentions": 7
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 0,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 2
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 3,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 4
+        }
+      ],
+      "review": 0
+    },
+    {
+      "product": "P510514",
+      "brand": "The Ordinary",
+      "name": "Retinal 0.2% Emulsion High-Strength Retinoid Nighttime Treatment",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "부정": 16,
+        "복합": 5,
+        "중립": 3,
+        "긍정": 26
+      },
+      "stars": {
+        "1~2점": 14,
+        "4~5점": 33,
+        "3점": 3
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 8,
+          "ok": 8,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 4,
+            "중립": 1,
+            "복합": 1,
+            "부정": 2
+          },
+          "stars": {
+            "4~5점": 5,
+            "3점": 1,
+            "1~2점": 2
+          }
+        },
+        "not_incentivized": {
+          "n": 26,
+          "ok": 26,
+          "failed": 0,
+          "sentiments": {
+            "부정": 9,
+            "복합": 3,
+            "긍정": 13,
+            "중립": 1
+          },
+          "stars": {
+            "1~2점": 8,
+            "4~5점": 17,
+            "3점": 1
+          }
+        }
+      },
+      "incentive_unknown": 16,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 3,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 5
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 9,
+          "negative": 4,
+          "neutral": 1,
+          "mentions": 14
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 14,
+          "negative": 7,
+          "neutral": 1,
+          "mentions": 22
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 22,
+          "negative": 10,
+          "neutral": 2,
+          "mentions": 34
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "mentions": 1
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 3,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 3
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 6,
+          "negative": 4,
+          "neutral": 0,
+          "mentions": 10
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 8,
+          "negative": 3,
+          "neutral": 1,
+          "mentions": 12
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 3,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 6
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 0,
+          "negative": 2,
+          "neutral": 1,
+          "mentions": 3
+        }
+      ],
+      "review": 2
+    },
+    {
+      "product": "P503913",
+      "brand": "Kiehl's Since 1851",
+      "name": "Ultra Facial Advanced Repair Barrier Cream",
+      "n": 50,
+      "ok": 50,
+      "failed": 0,
+      "sentiments": {
+        "긍정": 25,
+        "부정": 9,
+        "복합": 16
+      },
+      "stars": {
+        "4~5점": 37,
+        "1~2점": 9,
+        "3점": 4
+      },
+      "incentive": {
+        "incentivized": {
+          "n": 4,
+          "ok": 4,
+          "failed": 0,
+          "sentiments": {
+            "부정": 2,
+            "복합": 1,
+            "긍정": 1
+          },
+          "stars": {
+            "1~2점": 2,
+            "4~5점": 2
+          }
+        },
+        "not_incentivized": {
+          "n": 32,
+          "ok": 32,
+          "failed": 0,
+          "sentiments": {
+            "긍정": 16,
+            "부정": 6,
+            "복합": 10
+          },
+          "stars": {
+            "4~5점": 22,
+            "1~2점": 7,
+            "3점": 3
+          }
+        }
+      },
+      "incentive_unknown": 14,
+      "topics": [
+        {
+          "topic": "hydration",
+          "label": "보습·수분",
+          "positive": 20,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 23
+        },
+        {
+          "topic": "texture",
+          "label": "제형·흡수",
+          "positive": 10,
+          "negative": 3,
+          "neutral": 2,
+          "mentions": 15
+        },
+        {
+          "topic": "irritation",
+          "label": "자극·트러블",
+          "positive": 16,
+          "negative": 7,
+          "neutral": 0,
+          "mentions": 23
+        },
+        {
+          "topic": "efficacy",
+          "label": "효과 체감",
+          "positive": 15,
+          "negative": 2,
+          "neutral": 1,
+          "mentions": 18
+        },
+        {
+          "topic": "scent",
+          "label": "향",
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "mentions": 1
+        },
+        {
+          "topic": "packaging",
+          "label": "용기·사용성",
+          "positive": 0,
+          "negative": 2,
+          "neutral": 0,
+          "mentions": 2
+        },
+        {
+          "topic": "value",
+          "label": "가격·용량",
+          "positive": 1,
+          "negative": 14,
+          "neutral": 0,
+          "mentions": 15
+        },
+        {
+          "topic": "repurchase",
+          "label": "재구매·지속 사용",
+          "positive": 8,
+          "negative": 4,
+          "neutral": 0,
+          "mentions": 12
+        },
+        {
+          "topic": "skin_fit",
+          "label": "피부 타입 적합",
+          "positive": 2,
+          "negative": 3,
+          "neutral": 0,
+          "mentions": 5
+        },
+        {
+          "topic": "makeup",
+          "label": "메이크업 궁합",
+          "positive": 4,
+          "negative": 0,
+          "neutral": 2,
+          "mentions": 6
+        }
+      ],
+      "review": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "transform_marts",
+    "state": "failed",
+    "start_date": "2026-12-07T00:52:48.189576+00:00",
+    "end_date": "2026-12-07T00:52:50.457370+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "discover_ready",
+    "state": "success",
+    "start_date": "2026-12-07T00:52:31.781573+00:00",
+    "end_date": "2026-12-07T00:52:31.865145+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "validate_input",
+    "state": "success",
+    "start_date": "2026-12-07T00:52:32.133866+00:00",
+    "end_date": "2026-12-07T00:52:32.299285+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "ingest_raw",
+    "state": "success",
+    "start_date": "2026-12-07T00:52:33.182008+00:00",
+    "end_date": "2026-12-07T00:52:33.646617+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "transform_public",
+    "state": "success",
+    "start_date": "2026-12-07T00:52:34.246652+00:00",
+    "end_date": "2026-12-07T00:52:47.424125+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "quality_gate",
+    "state": "upstream_failed",
+    "start_date": "2026-12-07T00:52:51.179222+00:00",
+    "end_date": "2026-12-07T00:52:51.179222+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "logical_date": "",
+    "task_id": "publish_release",
+    "state": "upstream_failed",
+    "start_date": "2026-12-07T00:52:52.125898+00:00",
+    "end_date": "2026-12-07T00:52:52.125898+00:00"
+  }
+]

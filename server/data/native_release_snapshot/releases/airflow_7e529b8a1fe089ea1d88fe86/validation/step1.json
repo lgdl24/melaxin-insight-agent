@@ -1,0 +1,439 @@
+{
+  "status": "PASS",
+  "input_file_records": [
+    {
+      "source_id": "broad",
+      "file_name": "naver_search_trend_20251202_20261202.xlsx",
+      "kind": "search_xlsx",
+      "retrieved_on": "2026-12-03",
+      "row_count": 1464,
+      "sha256": "4cb5db3b8f13c013c9149f999524bbe3cf43a83dfa0925979994fb5b56e6b388",
+      "version_id": "cbfa3fa618cc2588ef8e5d112f964f9310e8077ec4cfd56139c469286587c349"
+    },
+    {
+      "source_id": "campaign_evidence",
+      "file_name": "campaign_evidence.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 14,
+      "sha256": "77fa53ef080e739d7348ba791693059a61e0da7589978307314fd8e6f1927df7",
+      "version_id": "0058764f316108d5c6f4ab875391d734676a90863a4b9098655eb6268cb0cf1e"
+    },
+    {
+      "source_id": "comparators",
+      "file_name": "naver_comparators_20251202_20261202.xlsx",
+      "kind": "search_xlsx",
+      "retrieved_on": "2026-12-03",
+      "row_count": 1830,
+      "sha256": "149cd77075ac6feb22d10ab5695bc9ddddbc05dedccd077ea76b9c584a50b2ec",
+      "version_id": "b82b1c13276fc99d47df54143d68b7c9bd2aeac0e7b46f2a5c64a1d2654a14a0"
+    },
+    {
+      "source_id": "content_public_sample",
+      "file_name": "content_public_sample.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 13,
+      "sha256": "a406adc19ba6b05199a7bb49d34faf416f4b583ecf4a1f51f43b18a325a74e4c",
+      "version_id": "f33a0fc9d3599932f51819144c0c9bcdd62fa1f1a08983edbae3fc467a3a63c4"
+    },
+    {
+      "source_id": "dec_promo_skus",
+      "file_name": "dec_promo_skus.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 3,
+      "sha256": "ad09b607d80cbcf8c8ac46816cbfd0bae5d41d51be01d0f0d68092c579bddb71",
+      "version_id": "912b711bda92ec72d27559205ea4302f96055e2d1c3071e3599aced78fd5fa33"
+    },
+    {
+      "source_id": "decomp",
+      "file_name": "naver_keyword_decomposition_20251202_20261202.xlsx",
+      "kind": "search_xlsx",
+      "retrieved_on": "2026-12-03",
+      "row_count": 1830,
+      "sha256": "0fba78668eee0e2e4a83bae4e4e3379861be57cc227dd2119aa47421664e61db",
+      "version_id": "b0788588bb74f6f2b07195ff7e5d78b206fcee5a7f4f5cecc526e21babb72f44"
+    },
+    {
+      "source_id": "event_calendar",
+      "file_name": "event_calendar.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 12,
+      "sha256": "012c6092b07be3e6eba1495a47c2e1088d96e71ab6b06c36579432aa4be1dfb2",
+      "version_id": "24f4fa8052565b3bd83d1ccd3604aae22021df64baf12a48dd30d6e9bd376fc3"
+    },
+    {
+      "source_id": "extension",
+      "file_name": "naver_competitor_extension_20251202_20261202.xlsx",
+      "kind": "search_xlsx",
+      "retrieved_on": "2026-12-03",
+      "row_count": 1830,
+      "sha256": "fd4f14c93dee6482da1603f871a3aaae20b7271638661a215f34a263071bff87",
+      "version_id": "0798836638b7dd8933d4050991f0bcd75c3552d8f3b0f8c1da9a9b6bef0a4742"
+    },
+    {
+      "source_id": "price_availability_observations",
+      "file_name": "price_availability_observations.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 9,
+      "sha256": "7b4aea10ef1f9bc8bc1a5499856a53e957a28622f44ca8cd3f7a33e008e413c0",
+      "version_id": "174f55e3ff6a22fedfac10b665e5eed663c23326e1cf6384e10904326ad6faa4"
+    },
+    {
+      "source_id": "promo_skus",
+      "file_name": "promo_skus.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 3,
+      "sha256": "ec4c1f94afdb00087e1a70bd9137e0a69d2fc740d6b50555bee8e5f37520fb95",
+      "version_id": "01e1eea954238d1c0db9234c83ccc8927dc150d3722d61cdcc1151d2fa76cae7"
+    },
+    {
+      "source_id": "step3_competitor_event_evidence",
+      "file_name": "step3_competitor_event_evidence.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 7,
+      "sha256": "4352871febb7b47ef0e403389e8b7612abfd95109025dc33277d532e9a0d9c3f",
+      "version_id": "c810020d9b1277af79b50e84da27908390154b9d01e999421a3fc870a535d1d4"
+    },
+    {
+      "source_id": "step3_competitor_offer_evidence",
+      "file_name": "step3_competitor_offer_evidence.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 6,
+      "sha256": "a350be15b642df8ebdeed8801b8bd173950f0b64fd86aa7a792849b8df373591",
+      "version_id": "26a5e60feca9480fd7577c519c59ffe9e59d7a9e28c507a3584031b1980bc201"
+    },
+    {
+      "source_id": "step3_context_calendar",
+      "file_name": "step3_context_calendar.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 6,
+      "sha256": "11413fb711bdae0b771ceace2266d071546f1a30593d2975fddce1d6426dae7b",
+      "version_id": "2a2f15a691500760d0042d236cf92988a2c3db23493da0647e12380de39f6134"
+    },
+    {
+      "source_id": "step3_root_cause_evidence",
+      "file_name": "step3_root_cause_evidence.csv",
+      "kind": "public_evidence_csv",
+      "retrieved_on": null,
+      "row_count": 11,
+      "sha256": "35c2d32f7c93b37dec635194ac1a66d94fbc014b861b54f1fc6323c2c53f27a1",
+      "version_id": "9b636bb97f94a346d24afc5e73f744c3e446c318b7cb45f3712a219aaafe2147"
+    },
+    {
+      "source_id": "strict",
+      "file_name": "naver_strict_20251202_20261202.xlsx",
+      "kind": "search_xlsx",
+      "retrieved_on": "2026-12-03",
+      "row_count": 1830,
+      "sha256": "3397e70920e089387c34d25f3cfc6f841982265c3264efce2c2686828d90c001",
+      "version_id": "9c3f46109cf819b5b84a034678188b4487505d72e91fb6038a88ad8115a5d105"
+    }
+  ],
+  "stored_rows": {
+    "source_version": 15,
+    "raw_search_group": 24,
+    "raw_search_daily": 8784,
+    "raw_public_evidence": 84
+  },
+  "runs": [
+    {
+      "run_id": 1,
+      "started_at_utc": "2026-12-07T00:53:00+00:00",
+      "completed_at_utc": "2026-12-07T00:53:00+00:00",
+      "status": "SUCCEEDED",
+      "new_versions": 15,
+      "reused_versions": 0,
+      "error_message": null
+    },
+    {
+      "run_id": 2,
+      "started_at_utc": "2026-12-07T00:53:00+00:00",
+      "completed_at_utc": "2026-12-07T00:53:00+00:00",
+      "status": "SUCCEEDED",
+      "new_versions": 0,
+      "reused_versions": 15,
+      "error_message": null
+    }
+  ],
+  "search_batch_count": 5,
+  "query_group_occurrences": 24,
+  "unique_group_ids": 18,
+  "query_group_days": [
+    {
+      "source_id": "broad",
+      "group_id": "anua_brand",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "broad",
+      "group_id": "cream_broad",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "broad",
+      "group_id": "mist_broad",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "broad",
+      "group_id": "serum_broad",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "comparators",
+      "group_id": "goodal_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "comparators",
+      "group_id": "hydrating_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "comparators",
+      "group_id": "oy_sale",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "comparators",
+      "group_id": "serum_strict",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "comparators",
+      "group_id": "torriden_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "decomp",
+      "group_id": "anua_serum_generic",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "decomp",
+      "group_id": "goodal_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "decomp",
+      "group_id": "serum_broad",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "decomp",
+      "group_id": "serum_strict",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "decomp",
+      "group_id": "suzy_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 222
+    },
+    {
+      "source_id": "extension",
+      "group_id": "anua_txa",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 29
+    },
+    {
+      "source_id": "extension",
+      "group_id": "mediheal_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "extension",
+      "group_id": "pdrn_generic",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "extension",
+      "group_id": "serum_strict",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "extension",
+      "group_id": "wellage_ampoule",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "strict",
+      "group_id": "cream_strict",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "strict",
+      "group_id": "medicube_pdrn",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 4
+    },
+    {
+      "source_id": "strict",
+      "group_id": "mist_strict",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 10
+    },
+    {
+      "source_id": "strict",
+      "group_id": "serum_strict",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 0
+    },
+    {
+      "source_id": "strict",
+      "group_id": "suzy_serum",
+      "days": 366,
+      "start_day": "2025-12-02",
+      "end_day": "2026-12-02",
+      "reported_zeros": 222
+    }
+  ],
+  "raw_reported_zeros": 487,
+  "checkpoint_matched_rows": 6588,
+  "checkpoint_max_absolute_error": 0,
+  "checkpoint_reference": "previous BI PM SQLite mart export, derived from the same archived inputs",
+  "decomp_daily_max_residual": 2.0000000006348273e-05,
+  "opening_4day_metrics": [
+    {
+      "group_id": "anua_serum_generic",
+      "sep": 67.90465,
+      "dec": 74.68588,
+      "sep_n": 4,
+      "dec_n": 4,
+      "change_pct": 9.98640004771396
+    },
+    {
+      "group_id": "serum_broad",
+      "sep": 83.67516499999999,
+      "dec": 82.6589025,
+      "sep_n": 4,
+      "dec_n": 4,
+      "change_pct": -1.2145330098841112
+    },
+    {
+      "group_id": "serum_strict",
+      "sep": 11.1419,
+      "dec": 5.460085,
+      "sep_n": 4,
+      "dec_n": 4,
+      "change_pct": -50.995027778027094
+    },
+    {
+      "group_id": "suzy_serum",
+      "sep": 4.6285975,
+      "dec": 2.51293,
+      "sep_n": 4,
+      "dec_n": 4,
+      "change_pct": -45.7086082771293
+    }
+  ],
+  "dec_event_days_available": 4,
+  "dec_event_days_expected": 7,
+  "data_cutoff": "2026-12-02",
+  "historical_retrieval": "2026-12-03 KST",
+  "failure_retry_test": {
+    "status": "PASS",
+    "case": "invalid URL after one revised source; isolated validation database",
+    "initial_counts": {
+      "source_version": 15,
+      "raw_search_group": 24,
+      "raw_search_daily": 8784,
+      "raw_public_evidence": 84
+    },
+    "failed_run_message": "content_public_sample.csv: source URL missing at record 2",
+    "failed_run_source_links": 0,
+    "after_failure_counts": {
+      "source_version": 15,
+      "raw_search_group": 24,
+      "raw_search_daily": 8784,
+      "raw_public_evidence": 84
+    },
+    "recovery_run": {
+      "run_id": 3,
+      "new_versions": 1,
+      "reused_versions": 14
+    },
+    "repeat_after_recovery": {
+      "run_id": 4,
+      "new_versions": 0,
+      "reused_versions": 15
+    }
+  },
+  "duplicate_date_test": {
+    "status": "PASS",
+    "case": "duplicate date in XLSX copy",
+    "error": "naver_search_trend_20251202_20261202.xlsx: date/column mismatch at row 9"
+  }
+}

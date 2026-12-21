@@ -1,0 +1,5 @@
+business_date,market,channel,currency,data_origin,expected_offers,sales_complete_offers,ads_complete_offers,inventory_complete_offers,finance_complete_offers,net_sales_krw,net_units,impressions,clicks,spend_krw,attributed_revenue_krw,available_qty,contribution_proxy_krw,ctr_pct,cpc_krw,roas_pct
+2026-12-01,KR,FX_CHANNEL,KRW,SYNTHETIC_FIXTURE,2,2,2,2,2,54000,6,1500,40,6000,21000,48,12600,2.6666666666666665,150.0,350.0
+2026-12-02,KR,FX_CHANNEL,KRW,SYNTHETIC_FIXTURE,2,2,2,2,2,27000,3,3000,80,12000,42000,48,-2700,2.6666666666666665,150.0,350.0
+2026-12-03,KR,FX_CHANNEL,KRW,SYNTHETIC_FIXTURE,2,1,2,1,1,,,3000,80,12000,42000,,,2.6666666666666665,150.0,350.0
+2026-12-04,KR,FX_CHANNEL,KRW,SYNTHETIC_FIXTURE,2,2,2,1,1,54000,6,3000,80,12000,42000,,,2.6666666666666665,150.0,350.0

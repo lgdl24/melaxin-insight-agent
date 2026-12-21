@@ -1,0 +1,21 @@
+run_id,task_id,attempt,started_at_utc,ended_at_utc,status,duration_seconds,detail,log_path
+airflow_19cc5faa2d48d080b93655f2,validate_input,1,2026-12-07T00:48:04.902+00:00,2026-12-07T00:48:05.010+00:00,SUCCESS,0.107,,runs/airflow_19cc5faa2d48d080b93655f2/logs/validate_input_1.log
+airflow_19cc5faa2d48d080b93655f2,ingest_raw,1,2026-12-07T00:48:05.582+00:00,2026-12-07T00:48:05.971+00:00,SUCCESS,0.389,,runs/airflow_19cc5faa2d48d080b93655f2/logs/ingest_raw_1.log
+airflow_19cc5faa2d48d080b93655f2,transform_public,1,2026-12-07T00:48:06.772+00:00,2026-12-07T00:48:20.342+00:00,SUCCESS,13.57,,runs/airflow_19cc5faa2d48d080b93655f2/logs/transform_public_1.log
+airflow_19cc5faa2d48d080b93655f2,transform_marts,1,2026-12-07T00:48:20.885+00:00,2026-12-07T00:48:23.624+00:00,SUCCESS,2.739,,runs/airflow_19cc5faa2d48d080b93655f2/logs/transform_marts_1.log
+airflow_19cc5faa2d48d080b93655f2,quality_gate,1,2026-12-07T00:48:23.924+00:00,2026-12-07T00:48:23.987+00:00,SUCCESS,0.063,,runs/airflow_19cc5faa2d48d080b93655f2/logs/quality_gate_1.log
+airflow_19cc5faa2d48d080b93655f2,publish_release,1,2026-12-07T00:48:25.033+00:00,2026-12-07T00:48:25.094+00:00,SUCCESS,0.061,,runs/airflow_19cc5faa2d48d080b93655f2/logs/publish_release_1.log
+airflow_033adfe4ed0ee00e371cbd14,validate_input,1,2026-12-07T00:48:26.908+00:00,2026-12-07T00:48:27.003+00:00,SKIPPED_DUPLICATE,0.095,,runs/airflow_033adfe4ed0ee00e371cbd14/logs/validate_input_1.log
+airflow_16155c7f135786daf130e597,validate_input,1,2026-12-07T00:52:01.873+00:00,2026-12-07T00:52:01.968+00:00,SKIPPED_DUPLICATE,0.096,,runs/airflow_16155c7f135786daf130e597/logs/validate_input_1.log
+airflow_b8d5f2d5eccf7850206fc3d5,validate_input,1,2026-12-07T00:52:17.100+00:00,2026-12-07T00:52:17.185+00:00,FAILED,0.086,ValueError: checksum mismatch: step3/fixtures/oms.csv,runs/airflow_b8d5f2d5eccf7850206fc3d5/logs/validate_input_1.log
+airflow_b8c7df55c84f4d8d39182302,validate_input,1,2026-12-07T00:52:32.198+00:00,2026-12-07T00:52:32.286+00:00,SUCCESS,0.088,,runs/airflow_b8c7df55c84f4d8d39182302/logs/validate_input_1.log
+airflow_b8c7df55c84f4d8d39182302,ingest_raw,1,2026-12-07T00:52:33.247+00:00,2026-12-07T00:52:33.633+00:00,SUCCESS,0.385,,runs/airflow_b8c7df55c84f4d8d39182302/logs/ingest_raw_1.log
+airflow_b8c7df55c84f4d8d39182302,transform_public,1,2026-12-07T00:52:34.309+00:00,2026-12-07T00:52:47.399+00:00,SUCCESS,13.091,,runs/airflow_b8c7df55c84f4d8d39182302/logs/transform_public_1.log
+airflow_b8c7df55c84f4d8d39182302,transform_marts,1,2026-12-07T00:52:48.264+00:00,2026-12-07T00:52:50.408+00:00,FAILED,2.144,RuntimeError: child exit 1; see transform_marts_1.log,runs/airflow_b8c7df55c84f4d8d39182302/logs/transform_marts_1.log
+airflow_7e529b8a1fe089ea1d88fe86,validate_input,1,2026-12-07T00:52:59.337+00:00,2026-12-07T00:52:59.430+00:00,SUCCESS,0.093,,runs/airflow_7e529b8a1fe089ea1d88fe86/logs/validate_input_1.log
+airflow_7e529b8a1fe089ea1d88fe86,ingest_raw,1,2026-12-07T00:53:00.408+00:00,2026-12-07T00:53:00.805+00:00,SUCCESS,0.397,,runs/airflow_7e529b8a1fe089ea1d88fe86/logs/ingest_raw_1.log
+airflow_7e529b8a1fe089ea1d88fe86,transform_public,1,2026-12-07T00:53:01.884+00:00,2026-12-07T00:53:01.993+00:00,RETRY,0.11,"TimeoutExpired: Command '['/home/airflow/anua-dbt-venv/bin/python', '-c', 'import time; time.sleep(3)']' timed out after 0.1 seconds",runs/airflow_7e529b8a1fe089ea1d88fe86/logs/transform_public_1.log
+airflow_7e529b8a1fe089ea1d88fe86,transform_public,2,2026-12-07T00:53:07.281+00:00,2026-12-07T00:53:20.114+00:00,SUCCESS,12.834,,runs/airflow_7e529b8a1fe089ea1d88fe86/logs/transform_public_2.log
+airflow_7e529b8a1fe089ea1d88fe86,transform_marts,1,2026-12-07T00:53:20.400+00:00,2026-12-07T00:53:22.983+00:00,SUCCESS,2.583,,runs/airflow_7e529b8a1fe089ea1d88fe86/logs/transform_marts_1.log
+airflow_7e529b8a1fe089ea1d88fe86,quality_gate,1,2026-12-07T00:53:23.477+00:00,2026-12-07T00:53:23.559+00:00,SUCCESS,0.082,,runs/airflow_7e529b8a1fe089ea1d88fe86/logs/quality_gate_1.log
+airflow_7e529b8a1fe089ea1d88fe86,publish_release,1,2026-12-07T00:53:24.483+00:00,2026-12-07T00:53:24.554+00:00,SUCCESS,0.071,,runs/airflow_7e529b8a1fe089ea1d88fe86/logs/publish_release_1.log

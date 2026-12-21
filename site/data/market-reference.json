@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-22",
+  "sales_mix_period": "2026년 1~9월",
+  "sales_mix_scope": "브랜드501 회사 전체",
+  "sales_mix": [
+    {"market": "OVERSEAS", "share": 97, "label": "해외"},
+    {"market": "KR", "share": 3, "label": "한국(차감)"}
+  ],
+  "performance": [
+    {"title": "광고비 비중", "value": "34.6%", "note": "2026년 1~9월 광고비 1,649억 원 ÷ 매출 4,772억 원. 같은 기간 에이피알은 21.0%"},
+    {"title": "광고비 1원당 매출", "value": "약 2.9원", "note": "같은 숫자로 계산한 전체 매출 기준 값. 광고로 생긴 매출만 따진 ROAS가 아님"},
+    {"title": "운반비 비중", "value": "15.7%", "note": "같은 기간 매출 대비. 에이피알은 7.6%"},
+    {"title": "미국 비중", "value": "80% 이상", "note": "닥터멜락신 브랜드 기준, 2026년 2월 보도에 실린 회사 설명"}
+  ],
+  "sources": [
+    {"label": "아시아경제 2026-11-27(매출·해외 비중·광고비·미국 틱톡샵 점유율)", "url": "https://view.asiae.co.kr/article/2026112710282963979"},
+    {"label": "인사이트코리아(해외 매출·광고비·운반비·인수 계약)", "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259962"},
+    {"label": "라이브뉴스 2026-02-09(미국 80% 이상·영국)", "url": "https://www.livesnews.com/news/article.html?no=59382"},
+    {"label": "공무원수험신문 2026-09-07(Target)", "url": "https://gosiweek.com/article/1065603760410261"},
+    {"label": "라이브뉴스 2026-01-26(Ulta 입점 추진)", "url": "https://www.livesnews.com/news/article.html?no=58985"}
+  ],
+  "markets": [
+    {
+      "id": "US",
+      "name": "미국",
+      "priority": "핵심",
+      "share_text": "닥터멜락신 매출의 80% 이상(회사 설명)",
+      "reason": "2026년 10월 미국 틱톡샵 스킨케어에서 메디큐브(2,050만 달러)에 이어 2위(770만 달러)로 보도",
+      "channels": "TikTok Shop · Amazon · Target · Ulta",
+      "decision": "채널·소재별 광고 효율과 할인 폭을 함께 검토",
+      "data": "판매·광고·리뷰 원천 미연결(판매자 계정 API·승인 파일 필요); 공개 기사 신호만 수집"
+    },
+    {
+      "id": "GB",
+      "name": "영국",
+      "priority": "성장",
+      "reason": "2026년 2월 보도에서 회사가 영국 틱톡샵 스킨케어 1위와 Boots 입점 확정을 밝힘. 매출 비중은 확인하지 못함",
+      "channels": "TikTok Shop UK · Boots",
+      "decision": "미국에서 검증한 소재를 옮길 시장인지 확인",
+      "data": "공개 기사 신호만 수집; 판매 데이터는 승인 필요"
+    },
+    {
+      "id": "KR",
+      "name": "한국",
+      "priority": "관측",
+      "reason": "매출 비중은 작지만 공식몰을 매일 관측할 수 있어 가격·재고·고객 반응의 근거로 사용",
+      "channels": "공식몰",
+      "decision": "할인·품절·고객 반응 변화 확인",
+      "data": "공식몰 10개 상품 가격·재고·평점과 리뷰 게시판 첫 페이지를 최신화할 때마다 수집(robots.txt 허용 범위)"
+    },
+    {
+      "id": "JP",
+      "name": "일본",
+      "priority": "확인 필요",
+      "reason": "2026년 8월 말 오프라인 진출이 2차 자료에 있으나 매출 비중은 확인하지 못함",
+      "channels": "오프라인 매장(2차 자료)",
+      "decision": "회사 자료로 진출 현황 확인",
+      "data": "연결한 원천 없음"
+    }
+  ],
+  "market_coverage_note": "해외·한국 비중은 브랜드501 회사 전체 기준이고 미국 비중은 닥터멜락신 브랜드 기준이라 서로 더하거나 빼지 않음. 한국 비중은 전체 매출 4,772억 원에서 해외 매출 4,625억 원을 뺀 값. 비용 비중은 매출 취소분을 빼기 전 기준.",
+  "news_doc": "https://blog.gdeltproject.org/gdelt-2-0-api-now-supports-raw-result-counts/",
+  "wiki_doc": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/"
+}

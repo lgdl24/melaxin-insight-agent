@@ -1,0 +1,38 @@
+<header class="head">
+  <p><span class="st real">브랜드 전략 · 근거 기반 시장 선택</span></p>
+  <h1>닥터멜락신 핵심 시장 모니터링</h1>
+  <p class="lede">미국을 먼저 보고, 영국 성장 신호를 따로 확인합니다. 한국은 공식몰을 매일 관측할 수 있는 시장으로 씁니다. 실제 매출과 공개 관심 신호를 섞지 않습니다.</p>
+  <ul class="jump"><li><a href="#market-priority">시장 우선순위</a></li><li><a href="#market-live">동적 신호</a></li><li><a href="#market-products">한국 공식몰 상품</a></li><li><a href="#market-next">대응 검토</a></li></ul>
+</header>
+<section class="sec" id="market-priority">
+  <div class="sec-head"><h2>어디에 집중할 것인가</h2><span class="st none">보도 기준 · 실시간 아님</span></div>
+  <p class="sub">막대는 닥터멜락신을 운영하는 브랜드501의 2026년 1~9월 회사 전체 매출 비중입니다. 언론 보도에 실린 숫자이며 이 도구가 잰 값이 아닙니다.</p>
+  <div class="mixbar" id="marketMix" role="img"></div>
+  <dl class="figs" id="marketPerf"></dl>
+  <div class="note"><h3>광고 효율이 이익을 좌우하는 구조</h3><p>매출의 약 3분의 1을 광고에 쓰므로, 할인 폭과 광고비를 따로 보면 남는 돈을 잘못 읽을 수 있습니다. 채널별 광고비, 할인, 배송비를 뺀 기여이익을 함께 봐야 하며, 이 계산에는 회사 내부 데이터가 필요합니다.</p></div>
+  <div class="mkts" id="marketTiles"></div>
+  <details class="fold"><summary>시장별 근거 표 <span class="n" id="marketMatrixN"></span></summary><div class="body"><div class="scroll"><table id="marketMatrix"></table></div></div></details>
+  <p class="fine" id="marketEvidence"></p>
+</section>
+<section class="sec" id="market-live">
+  <div class="sec-head"><h2>시장별 동적 데이터</h2><span class="st pending" id="marketStatus">수집 상태 확인 중</span></div>
+  <p class="sub">GDELT 매체 소재국별 브랜드 기사 건수(판매·고객 수 아님)와 위키백과 성분 문서 조회(글로벌 관심 보조값)를 일별 재조회합니다. 실패·미실행은 0으로 채우지 않습니다.</p>
+  <dl class="figs" id="marketCoverage"></dl>
+  <p class="fine" id="marketLast"></p>
+  <div class="scroll"><table id="marketSignals"></table></div>
+  <details class="fold"><summary>날짜별 관측값 표 <span class="n" id="marketHistoryN"></span></summary><div class="body"><div class="filters" style="margin-top:12px"><label>시계열 선택<select id="marketSeries"></select></label></div><div class="scroll"><table id="marketHistory"></table></div></div></details>
+  <p class="fine">공개판은 GitHub Actions의 오픈 API 갱신 파일만 읽습니다. 로컬 운영자의 승인 데이터 및 리뷰 원문은 발행되지 않습니다.</p>
+</section>
+<section class="sec" id="market-products">
+  <div class="sec-head"><h2>한국 공식몰 상품 관측</h2><span class="st real" id="st-market-products">실제 공개 데이터</span></div>
+  <p class="sub">닥터멜락신 한국 공식몰(melaxin.com) 상품 10개의 표시 가격, 재고, 평점, 리뷰 수를 최신화할 때마다 읽습니다. 쿠폰·적립금·증정은 표시가에 없어 실제 결제가와 다를 수 있습니다. 미국 채널 가격·리뷰는 허용된 원천을 확보하기 전까지 미연결입니다.</p>
+  <dl class="figs" id="marketProductFigs"></dl>
+  <details class="fold"><summary>상품별 가격·재고·평점 표 <span class="n" id="marketProductN"></span></summary><div class="body"><div class="scroll"><table id="marketProductTable"></table></div></div></details>
+  <p class="fine" id="marketProductNote"></p>
+</section>
+<section class="sec" id="market-next">
+  <div class="sec-head"><h2>무엇을 검토할 것인가</h2><span class="st none">규칙 기반 제안 · 사람 판단</span></div>
+  <p class="sub">최근 7일 및 직전 7일이 모두 관측된 경우에만 비교합니다. 수치가 변해도 직접적인 매출 원인이라고 단정하지 않습니다.</p>
+  <div id="marketAlerts" class="cards"></div>
+  <div class="note"><h3>승인 데이터 입력</h3><p>TikTok Shop, Amazon, Target, Ulta 등에서 적법하게 확보한 리뷰 파일은 고객 리뷰 탭에서 검증·분류할 수 있습니다.</p><a href="./reviews.html#import">리뷰 파일 직접 입력 →</a></div>
+</section>

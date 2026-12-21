@@ -1,0 +1,19 @@
+metric,owner,origin,grain,unit,definition,missing_behavior,aggregation
+search_change_pct,Marketing,PUBLIC_OBSERVATION,snapshot x group x window,%,100*(Dec_avg/Sep_avg-1) within same source version,NULL when incomplete or zero baseline,not additive
+displayed_price_krw,Sales,PUBLIC_OBSERVATION,event x offer,KRW,observed listed or announced price,retain qualifier and observed date,not additive
+displayed_krw_per_10ml,Sales,PUBLIC_OBSERVATION,event x offer,KRW/10ml,price/main_ml*10,NULL if volume unknown or conflict,not additive
+scheduled_ship_start,SCM,PUBLIC_OBSERVATION,source observation,date,announced ship start not actual delivery,keep separate observations,not additive
+order_line_count,Sales,SYNTHETIC_FIXTURE,date x market x channel x offer,count,number of order lines not distinct customer orders,NULL if incomplete OMS,sum disjoint partitions
+net_units,Sales,SYNTHETIC_FIXTURE,date x market x channel x offer,unit,ordered_qty-cancelled_qty-returned_qty,NULL if incomplete OMS,sum disjoint complete partitions
+net_sales_krw,Sales,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW,gross-discount-cancelled_net-refund_net,NULL if incomplete OMS,sum disjoint complete partitions
+impressions,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,count,sum impression counts,NULL if incomplete Ads,sum disjoint complete partitions
+clicks,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,count,sum click counts,NULL if incomplete Ads,sum disjoint complete partitions
+spend_krw,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW,sum ad spend,NULL if incomplete Ads,sum disjoint complete partitions
+attributed_revenue_krw,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW,platform attributed revenue (not OMS sales),NULL if incomplete Ads,sum within same platform attribution policy
+ctr_pct,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,%,100*clicks/impressions,NULL zero denominator or incomplete Ads,recompute from sums
+cpc_krw,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW/click,spend/clicks,NULL zero denominator or incomplete Ads,recompute from sums
+roas_pct,Marketing,SYNTHETIC_FIXTURE,date x market x channel x offer,%,100*attributed_revenue/spend,NULL zero denominator or incomplete Ads,recompute from sums
+available_qty,SCM,SYNTHETIC_FIXTURE,date x market x channel x offer,unit,EOD sum(on_hand-reserved) across both expected warehouses,NULL if incomplete warehouses or WMS,sum disjoint stock pools within one date only
+settled_net_krw,Finance,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW,sum ERP original-order-day allocated net,NULL if incomplete ERP,sum disjoint complete partitions
+oms_erp_gap_krw,Finance,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW,OMS net minus comparable ERP net,NULL if either unavailable,sum comparable complete partitions
+contribution_proxy_krw,Finance,SYNTHETIC_FIXTURE,date x market x channel x offer,KRW,OMS net minus COGS-channel fees-fulfillment-ad spend,NULL if not reconciled or Ads unavailable,sum disjoint complete partitions (not official profit)

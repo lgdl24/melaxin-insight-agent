@@ -1,0 +1,68 @@
+COMMAND: ['/home/airflow/anua-dbt-venv/bin/python', '/opt/anua/step4/replay_stage3.py', '/data/runs/airflow_b8c7df55c84f4d8d39182302/work', '2', '2026-12-07 09:00:00']
+[0m00:52:49  Running with dbt=1.12.8
+[0m00:52:49  Registered adapter: duckdb=1.11.1
+[0m00:52:49  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:52:49  Found 13 models, 15 data tests, 14 sources, 514 macros
+[0m00:52:49  
+[0m00:52:49  Concurrency: 2 threads (target='local')
+[0m00:52:49  
+[0m00:52:50  1 of 28 START sql table model bi_fixture.dim_fixture_scope ..................... [RUN]
+[0m00:52:50  2 of 28 START sql table model bi.mart_internal_readiness ....................... [RUN]
+[0m00:52:50  1 of 28 OK created sql table model bi_fixture.dim_fixture_scope ................ [[32mOK[0m in 0.07s]
+[0m00:52:50  3 of 28 START sql table model bi.mart_marketing_search ......................... [RUN]
+[0m00:52:50  2 of 28 OK created sql table model bi.mart_internal_readiness .................. [[32mOK[0m in 0.07s]
+[0m00:52:50  4 of 28 START sql table model bi.mart_sales_offer .............................. [RUN]
+[0m00:52:50  3 of 28 OK created sql table model bi.mart_marketing_search .................... [[32mOK[0m in 0.02s]
+[0m00:52:50  5 of 28 START sql table model bi.mart_scm_observation .......................... [RUN]
+[0m00:52:50  4 of 28 OK created sql table model bi.mart_sales_offer ......................... [[32mOK[0m in 0.03s]
+[0m00:52:50  6 of 28 START test raw_domain_values ........................................... [RUN]
+[0m00:52:50  5 of 28 OK created sql table model bi.mart_scm_observation ..................... [[32mOK[0m in 0.03s]
+[0m00:52:50  7 of 28 START test raw_key_unique .............................................. [RUN]
+[0m00:52:50  6 of 28 PASS raw_domain_values ................................................. [[32mPASS[0m in 0.03s]
+[0m00:52:50  8 of 28 START test raw_scope ................................................... [RUN]
+[0m00:52:50  7 of 28 FAIL 1 raw_key_unique .................................................. [[31mFAIL 1[0m in 0.02s]
+[0m00:52:50  9 of 28 START test internal_readiness .......................................... [RUN]
+[0m00:52:50  8 of 28 PASS raw_scope ......................................................... [[32mPASS[0m in 0.01s]
+[0m00:52:50  10 of 28 START test public_mart_grains ......................................... [RUN]
+[0m00:52:50  9 of 28 PASS internal_readiness ................................................ [[32mPASS[0m in 0.01s]
+[0m00:52:50  11 of 28 START test public_reconciliation ...................................... [RUN]
+[0m00:52:50  10 of 28 PASS public_mart_grains ............................................... [[32mPASS[0m in 0.01s]
+[0m00:52:50  12 of 28 SKIP relation bi_fixture.fact_source_coverage ......................... [[33mSKIP[0m]
+[0m00:52:50  13 of 28 SKIP test receipt_actual_count ........................................ [[33mSKIP[0m]
+[0m00:52:50  14 of 28 SKIP relation bi_fixture.fact_ads_daily ............................... [[33mSKIP[0m]
+[0m00:52:50  11 of 28 PASS public_reconciliation ............................................ [[32mPASS[0m in 0.01s]
+[0m00:52:50  15 of 28 SKIP relation bi_fixture.fact_finance_daily ........................... [[33mSKIP[0m]
+[0m00:52:50  16 of 28 SKIP relation bi_fixture.fact_inventory_daily ......................... [[33mSKIP[0m]
+[0m00:52:50  17 of 28 SKIP relation bi_fixture.fact_sales_daily ............................. [[33mSKIP[0m]
+[0m00:52:50  18 of 28 SKIP relation bi_fixture.mart_commerce_daily .......................... [[33mSKIP[0m]
+[0m00:52:50  19 of 28 SKIP test finance_reconciliation ...................................... [[33mSKIP[0m]
+[0m00:52:50  20 of 28 SKIP test fixture_coverage ............................................ [[33mSKIP[0m]
+[0m00:52:50  21 of 28 SKIP test fixture_grain ............................................... [[33mSKIP[0m]
+[0m00:52:50  22 of 28 SKIP test fixture_reconcile_each_domain ............................... [[33mSKIP[0m]
+[0m00:52:50  23 of 28 SKIP test fixture_scenarios ........................................... [[33mSKIP[0m]
+[0m00:52:50  24 of 28 SKIP test null_semantics .............................................. [[33mSKIP[0m]
+[0m00:52:50  25 of 28 SKIP test origin_separation ........................................... [[33mSKIP[0m]
+[0m00:52:50  26 of 28 SKIP relation bi_fixture.mart_channel_daily ........................... [[33mSKIP[0m]
+[0m00:52:50  27 of 28 SKIP relation bi_fixture.mart_quality_issues .......................... [[33mSKIP[0m]
+[0m00:52:50  28 of 28 SKIP test channel_coverage ............................................ [[33mSKIP[0m]
+[0m00:52:50  
+[0m00:52:50  Finished running 13 table models, 15 data tests in 0 hours 0 minutes and 0.23 seconds (0.23s).
+[0m00:52:50  
+[0m00:52:50  [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m00:52:50  
+[0m00:52:50  [[31mERROR[0m]: in test raw_key_unique (tests/raw_key_unique.sql)
+[0m00:52:50    Got 1 result, configured to fail if != 0
+[0m00:52:50  
+[0m00:52:50    compiled code at /data/runs/airflow_b8c7df55c84f4d8d39182302/work/step3/output/dbt_target/compiled/anua_bi_marts/tests/raw_key_unique.sql
+[0m00:52:50  
+[0m00:52:50  Done. PASS=10 WARN=0 ERROR=1 SKIP=17 NO-OP=0 REUSED=0 TOTAL=28
+
+Traceback (most recent call last):
+  File "/opt/anua/step4/replay_stage3.py", line 41, in <module>
+    run(Path(sys.argv[1]).resolve(),int(sys.argv[2]),sys.argv[3])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anua/step4/replay_stage3.py", line 28, in run
+    if r.returncode!=0: raise RuntimeError('Stage 3 dbt build/test failed')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Stage 3 dbt build/test failed
+RuntimeError: child exit 1; see transform_marts_1.log

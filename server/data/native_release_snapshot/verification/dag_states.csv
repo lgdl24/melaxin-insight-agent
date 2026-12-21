@@ -1,0 +1,6 @@
+scenario,dag_run_id,expected_state,actual_state
+baseline,scheduled__2026-12-07T00:00:00+00:00,success,success
+duplicate,portfolio_resume_20261207T005158736151_02_same_bytes_new_name,success,success
+corrupt,portfolio_resume_20261207T005214291587_03_corrupt_transport,failed,failed
+bad_keys,portfolio_resume_20261207T005229083244_04_bad_business_keys,failed,failed
+backfill,portfolio_resume_20261207T005256964391_05_late_backfill,success,success

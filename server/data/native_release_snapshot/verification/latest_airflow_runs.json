@@ -1,0 +1,56 @@
+[
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "run_id": "portfolio_resume_20261207T005256964391_05_late_backfill",
+    "state": "success",
+    "run_after": "2026-12-07T00:52:57.903258+00:00",
+    "logical_date": "",
+    "start_date": "2026-12-07T00:52:58.160422+00:00",
+    "end_date": "2026-12-07T00:53:25.353208+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "run_id": "portfolio_resume_20261207T005229083244_04_bad_business_keys",
+    "state": "failed",
+    "run_after": "2026-12-07T00:52:30.023682+00:00",
+    "logical_date": "",
+    "start_date": "2026-12-07T00:52:31.699305+00:00",
+    "end_date": "2026-12-07T00:52:53.145671+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "run_id": "portfolio_resume_20261207T005214291587_03_corrupt_transport",
+    "state": "failed",
+    "run_after": "2026-12-07T00:52:15.333399+00:00",
+    "logical_date": "",
+    "start_date": "2026-12-07T00:52:16.038809+00:00",
+    "end_date": "2026-12-07T00:52:23.039853+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "run_id": "portfolio_resume_20261207T005158736151_02_same_bytes_new_name",
+    "state": "success",
+    "run_after": "2026-12-07T00:51:59.679684+00:00",
+    "logical_date": "",
+    "start_date": "2026-12-07T00:52:00.656404+00:00",
+    "end_date": "2026-12-07T00:52:07.964632+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "run_id": "portfolio_20261207T004758_baseline",
+    "state": "success",
+    "run_after": "2026-12-07T00:48:03.271919+00:00",
+    "logical_date": "",
+    "start_date": "2026-12-07T00:48:25.715062+00:00",
+    "end_date": "2026-12-07T00:48:31.785816+00:00"
+  },
+  {
+    "dag_id": "anua_bi_replay_v4",
+    "run_id": "scheduled__2026-12-07T00:00:00+00:00",
+    "state": "success",
+    "run_after": "2026-12-07T00:00:00+00:00",
+    "logical_date": "2026-12-07T00:00:00+00:00",
+    "start_date": "2026-12-07T00:48:01.629549+00:00",
+    "end_date": "2026-12-07T00:48:25.474839+00:00"
+  }
+]

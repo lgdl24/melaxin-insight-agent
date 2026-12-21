@@ -1,0 +1,52 @@
+COMMAND: ['/home/airflow/anua-dbt-venv/bin/python', '/data/runs/airflow_19cc5faa2d48d080b93655f2/work/step1/ingest.py']
+{"run_id": 1, "new_versions": 15, "reused_versions": 0}
+COMMAND: ['/home/airflow/anua-dbt-venv/bin/python', '/data/runs/airflow_19cc5faa2d48d080b93655f2/work/step1/ingest.py']
+{"run_id": 2, "new_versions": 0, "reused_versions": 15}
+COMMAND: ['/home/airflow/anua-dbt-venv/bin/python', '/data/runs/airflow_19cc5faa2d48d080b93655f2/work/step1/verify.py']
+{
+  "status": "PASS",
+  "stored_rows": {
+    "source_version": 15,
+    "raw_search_group": 24,
+    "raw_search_daily": 8784,
+    "raw_public_evidence": 84
+  },
+  "checkpoint_matched_rows": 6588,
+  "checkpoint_max_absolute_error": 0,
+  "decomp_daily_max_residual": 2.0000000006348273e-05,
+  "dec_event_days_available": 4,
+  "failure_retry_test": {
+    "status": "PASS",
+    "case": "invalid URL after one revised source; isolated validation database",
+    "initial_counts": {
+      "source_version": 15,
+      "raw_search_group": 24,
+      "raw_search_daily": 8784,
+      "raw_public_evidence": 84
+    },
+    "failed_run_message": "content_public_sample.csv: source URL missing at record 2",
+    "failed_run_source_links": 0,
+    "after_failure_counts": {
+      "source_version": 15,
+      "raw_search_group": 24,
+      "raw_search_daily": 8784,
+      "raw_public_evidence": 84
+    },
+    "recovery_run": {
+      "run_id": 3,
+      "new_versions": 1,
+      "reused_versions": 14
+    },
+    "repeat_after_recovery": {
+      "run_id": 4,
+      "new_versions": 0,
+      "reused_versions": 15
+    }
+  },
+  "duplicate_date_test": {
+    "status": "PASS",
+    "case": "duplicate date in XLSX copy",
+    "error": "naver_search_trend_20251202_20261202.xlsx: date/column mismatch at row 9"
+  }
+}
+SUCCESS

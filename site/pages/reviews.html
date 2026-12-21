@@ -1,0 +1,106 @@
+<header class="head">
+  <h1>고객 리뷰 분석과 모델 검증</h1>
+  <p class="lede">닥터멜락신 한국 공식몰 리뷰는 최신화할 때마다 모아 분석하고, 미국 판매 채널 리뷰는 승인 파일로 직접 검증합니다. 기존 라이선스 표본은 모델 평가에만 사용합니다.</p>
+  <div class="overview" id="revTabs" aria-label="리뷰 화면 고르기">
+    <button type="button" class="ov" data-v="p-own" aria-selected="true"><span class="k"><i class="dot real"></i>자사 공식몰 리뷰</span><b id="ovOwn">—</b><small id="ovOwnNote">실제 공개 리뷰, 최신화할 때마다 갱신</small></button>
+    <button type="button" class="ov" data-v="p-models" aria-selected="false"><span class="k"><i class="dot real"></i>AI 모델 평가</span><b id="ovModel">—</b><small id="ovModelNote">정적 표본, 갱신 안 됨</small></button>
+    <button type="button" class="ov" data-v="p-import" aria-selected="false"><span class="k"><i class="dot none"></i>직접 검증</span><b>승인 파일 올리기</b><small>CSV·JSON 최대 500건, 브라우저 안에서만 분석</small></button>
+    <button type="button" class="ov" data-v="p-wait" aria-selected="false"><span class="k"><i class="dot pending"></i>연동 대기</span><b id="ovWait">YouTube · 판매 채널</b><small>정책과 권한을 확인하기 전까지 꺼 둡니다</small></button>
+  </div>
+</header>
+<div id="p-own">
+<section class="sec" id="own" aria-labelledby="h-own">
+  <div class="sec-head"><h2 id="h-own">공식몰 리뷰 분석</h2><span class="st real" id="st-own">실제 공개 리뷰</span><div class="tools"><button class="ghost" type="button" data-copy="own">링크 복사</button></div></div>
+  <p class="sub" id="ownNote"></p>
+  <dl class="figs" id="ownFigs"></dl>
+  <div class="empty" id="ownEmpty" hidden><b>데이터 부족</b>: 아직 모은 리뷰가 없습니다. 이 컴퓨터에서 최신화를 누르면 닥터멜락신 공식몰 리뷰를 모읍니다.</div>
+  <div class="finds" id="ownNotes"></div>
+  <h3 class="minor">상품별 반응</h3>
+  <div id="ownReact"></div>
+  <h3 class="minor">주제별 칭찬과 지적</h3>
+  <div class="filters"><label>주제별로 볼 상품<select id="ownProduct"></select></label></div>
+  <div id="ownTopicBars"></div>
+  <details class="fold"><summary>숫자 표로 보기 <span class="n">상품 <span data-n="ownTable"></span> · 주제 <span data-n="ownTopics"></span></span></summary><div class="body"><div class="scroll"><table id="ownTable"></table></div><div class="scroll"><table id="ownTopics"></table></div></div></details>
+  <div id="srcOwn" class="src-foot"></div>
+  <details class="how"><summary>수집 범위와 한계</summary><div class="body"><div>닥터멜락신 공식몰 robots.txt가 허용하는 페이지만 읽습니다. 전체 리뷰 게시판과 모니터링 상품별 리뷰 목록의 첫 페이지, 그리고 리뷰 상세 페이지입니다. 다음 페이지와 분류 필터는 robots.txt가 막고 있어 읽지 않습니다. 그래서 리뷰가 15건을 넘는 상품은 최신 15건부터 모이고, 그 뒤로는 최신화할 때마다 새 리뷰가 쌓입니다. 최신화 사이에 15건을 넘게 올라온 상품은 일부가 빠질 수 있습니다. 이용약관 화면에는 개인정보처리방침만 나와 수집 금지 조항이 있는지 확인하지 못했습니다. 리뷰는 작성자의 글이라 원문과 근거 인용은 이 컴퓨터에만 두고, 작성자 이름과 사진은 저장하지 않습니다. 작성자가 지운 리뷰는 전체 목록이 첫 페이지에 보이는 상품에서만 확인해 함께 지웁니다. AI 모델은 영어 리뷰로 평가해 골랐으므로, 한국어 정확도는 사람 검토 결과가 쌓인 뒤 따로 잽니다.</div></div></details>
+</section>
+
+<section class="sec" id="daily" aria-labelledby="h-daily">
+  <div class="sec-head"><h2 id="h-daily">공식몰 표시 평점·리뷰 수</h2><span class="st real" id="st-daily">실제 공개 데이터</span><div class="tools"><button class="ghost" type="button" data-allcsv>전체 날짜 CSV</button><button class="ghost" type="button" data-copy="daily">링크 복사</button></div></div>
+  <p class="sub">닥터멜락신 공식몰 모니터링 상품의 표시 평점과 리뷰 수입니다. 경쟁 브랜드와의 비교는 경쟁·가격 페이지에 있습니다. 리뷰 수의 변화는 새로 작성된 리뷰 건수가 아니라 화면에 표시된 누적 수의 차이이며, 삭제나 비공개 처리도 섞일 수 있습니다.</p>
+  <dl class="figs" id="dailyFigs"></dl>
+  <div class="empty" id="dailyEmpty" hidden><b>데이터 부족</b>: 아직 공식몰 관측이 없습니다.</div>
+  <div id="dailyInsight"></div>
+  <details class="fold"><summary>상품별 표시 평점과 리뷰 수 표 <span class="n" data-n="dailyTable"></span></summary><div class="body"><div class="scroll"><table id="dailyTable"></table></div></div></details>
+  <div id="srcDaily" class="src-foot"></div>
+  <details class="how"><summary>수집 범위와 한계</summary><div class="body"><div>이 표는 상품 페이지에 공개된 평균 평점과 리뷰 수만 씁니다. 리뷰 본문 분석은 바로 아래 섹션에 있습니다. 같은 날 여러 번 최신화해도 하루 한 줄로 합쳐집니다. 리뷰가 10개 미만인 상품의 평점은 한두 건에 크게 흔들려 해석을 보류합니다. 구매 후기 작성 보상이나 노출 순서 같은 편향은 이 숫자에서 알 수 없습니다.</div></div></details>
+</section>
+</div>
+
+<div id="p-models" hidden>
+<section class="sec" id="models" aria-labelledby="h-models">
+  <div class="sec-head"><h2 id="h-models">AI 모델 비교와 도입 기준</h2><span class="st real">실측 평가, 갱신 안 됨</span><div class="tools"><button class="ghost" type="button" data-copy="models">링크 복사</button></div></div>
+  <p class="sub" id="modelsNote"></p>
+  <dl class="figs" id="modelFigs"></dl>
+  <div id="modelDecision"></div>
+  <div class="scroll"><table id="modelTable"></table></div>
+  <p class="fine score-note">열 제목의 기준은 평가 전에 정해 저장소에 먼저 올렸습니다. 기준에 못 미친 값은 붉게 표시합니다.</p>
+  <details class="fold"><summary>도입 기준과 정한 이유, 평가 전에 정함 <span class="n" data-n="thresholdTable"></span></summary><div class="body"><div class="scroll"><table id="thresholdTable"></table></div></div></details>
+  <div class="finds" id="modelLimits"></div>
+</section>
+
+<section class="sec" id="insights" aria-labelledby="h-insights">
+  <div class="sec-head"><h2 id="h-insights">모델 검증 전용 · 세포라 공개 표본</h2><span class="st real">정적 검증 표본 · 전략 판단 제외</span><div class="tools"><button class="ghost" type="button" data-copy="insights">링크 복사</button></div></div>
+  <p class="sub" id="insightsNote"></p>
+  <dl class="figs" id="insightFigs"></dl>
+  <div id="insightNotes"></div>
+  <h3 class="minor">상품별 반응</h3>
+  <div id="insightReact"></div>
+  <h3 class="minor">주제별 칭찬과 지적</h3>
+  <div class="filters"><label>주제별로 볼 상품<select id="insightBrand"></select></label></div>
+  <div id="insightTopicBars"></div>
+  <details class="fold"><summary>숫자 표로 보기 <span class="n">상품 <span data-n="insightTable"></span> · 주제 <span data-n="insightTopics"></span></span></summary><div class="body"><div class="scroll"><table id="insightTable"></table></div><div class="scroll"><table id="insightTopics"></table></div></div></details>
+  <div id="srcInsights" class="src-foot"></div>
+</section>
+</div>
+
+<div id="p-import" hidden>
+<section class="sec" id="import" aria-labelledby="h-import">
+  <div class="sec-head"><h2 id="h-import">정적 리뷰 데이터 직접 입력</h2><span class="st none">검증 전용 · 브라우저 내 처리</span></div>
+  <p class="sub">승인된 CSV 또는 JSON 파일을 최대 500건, 1MB까지 입력하세요. 데이터는 기본적으로 브라우저의 메모리에서만 분석되며 공개 저장소와 서버로 전송되지 않습니다. 실제 고객 데이터는 재사용 권한을 확보하고 개인정보를 제거해야 합니다.</p>
+  <div class="import-controls">
+    <label for="importFile">리뷰 파일 (.csv, .json)</label>
+    <input id="importFile" type="file" accept=".csv,.json,text/csv,application/json">
+    <div class="tools"><button class="ghost" id="importTemplate" type="button">CSV 예시 내려받기</button><button class="ghost" id="importClear" type="button">입력 지우기</button></div>
+    <details class="how"><summary>필수 열 및 평가 방법</summary><div class="body"><p><code>market, channel, product, review_date, text</code> 필수. <code>brand, rating, label, prediction</code> 선택. 날짜 YYYY-MM-DD, 국가 US/KR/GB/JP/HK/TW/CA/OTHER. label은 사람의 감성 정답, prediction은 모델의 기존 결과이며 긍정/부정/중립/복합 또는 영어 4종을 지원합니다. label이 없으면 정확도를 계산하지 않습니다.</p><p>브라우저 분석은 단순 규칙 기준선이며 LLM이 아닙니다. 정적 파일 분석은 자동 수집 통계에 섞이지 않습니다.</p></div></details>
+  </div>
+  <p id="importStatus" class="sub" role="status" aria-live="polite">파일을 선택하면 유효성 검사와 집계가 시작됩니다.</p>
+  <dl class="figs" id="importFigs"></dl>
+  <div id="importResult" hidden>
+    <h3 class="minor">국가·채널·상품별 규칙 기준선</h3><div class="scroll"><table id="importTable"></table></div>
+    <h3 class="minor">사람 라벨 기준 평가</h3><div class="scroll"><table id="importEvalTable"></table></div>
+  </div>
+  <div id="importLocal" hidden class="note"><h3>로컬 LLM 검증 (선택)</h3><p>기존 채택 모델 Claude Haiku로 같은 표본을 검증합니다. 이 버튼을 누를 경우 개인정보를 제거한 리뷰 문장이 Claude CLI를 통해 외부 모델에 전송되며 최대 $0.20의 모델 비용이 설정됩니다.</p><label><input type="checkbox" id="importConsent"> 리뷰의 분석 권한과 외부 모델 전송 권한을 확인했습니다.</label><div class="tools"><button type="button" class="ghost primary" id="importAnalyze" disabled>Haiku 검증 실행</button></div><p id="importAIStatus" role="status"></p><dl class="figs" id="importAIFigs"></dl></div>
+</section>
+</div>
+
+<div id="p-wait" hidden>
+<section class="sec" id="youtube" aria-labelledby="h-youtube">
+  <div class="sec-head"><h2 id="h-youtube">YouTube 댓글 반응</h2><span class="st pending" id="st-yt">정책 승인 대기</span><div class="tools"><button class="ghost" type="button" data-copy="youtube">링크 복사</button></div></div>
+  <p class="sub" id="ytNote">YouTube 데이터 기반 감성 분석은 별도 정책 승인과 개인정보처리방침 확인 전 실제 호출·분석을 비활성화합니다. 테스트된 구조만 유지합니다.</p>
+  <dl class="figs" id="ytFigs"></dl>
+  <div id="ytNotes"></div>
+  <h3 class="minor" id="ytCandHead" hidden>후보 영상, 사람이 골라야 추적합니다</h3>
+  <div class="scroll" id="ytCandWrap" hidden><table id="ytCandidates"></table></div>
+  <h3 class="minor" id="ytVidHead" hidden>추적 중인 영상</h3>
+  <div class="scroll" id="ytVidWrap" hidden><table id="ytVideos"></table></div>
+  <div class="srcs" id="srcYt"><span>출처</span><span><a href="https://developers.google.com/youtube/v3">YouTube Data API v3</a> · <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a> · <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></span></div>
+  <details class="how"><summary>수집 범위와 한계</summary><div class="body"><div>YouTube 화면은 읽지 않고 공식 API만 씁니다. 에이전트가 일주일에 한 번 후보 영상을 찾으면 사람이 추적할 영상을 고르고, 고른 영상의 최근 30일 댓글만 받습니다. 댓글 원문은 이 컴퓨터에만 두고 받은 지 30일이 지나면 분석 결과와 함께 지우며, 일주일에 한 번 다시 받아 YouTube에서 지워진 댓글도 지웁니다. 작성자 이름, 채널, 사진은 저장하지 않습니다. 감성과 주제는 이 도구가 계산한 값이며 YouTube가 낸 수치가 아닙니다. 댓글에는 별점과 구매 여부가 없어 정확도를 별점으로 잴 수 없고, 협찬 영상은 반응이 긍정으로 쏠릴 수 있습니다.</div></div></details>
+</section>
+
+<section class="sec" id="feeds" aria-labelledby="h-feeds">
+  <div class="sec-head"><h2 id="h-feeds">다른 판매 채널 리뷰 연동</h2><span class="st pending">승인 대기</span><div class="tools"><button class="ghost" type="button" data-copy="feeds">링크 복사</button></div></div>
+  <p class="sub">공식몰 밖의 판매 채널은 승인된 리뷰 내보내기 파일(JSON, CSV, XML)을 받으면 같은 에이전트로 분석합니다. robots.txt나 약관이 막는 곳의 리뷰 본문은 수집하지 않습니다.</p>
+  <dl class="figs" id="feedFigs"></dl>
+</section>
+</div>

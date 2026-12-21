@@ -1,0 +1,439 @@
+{
+ "origin": "OWN_STORE_REVIEWS",
+ "generated_at": "2026-12-21T17:01:00.024411+00:00",
+ "source": "https://melaxin.com/board/review/4/",
+ "store": "닥터멜락신 한국 공식몰 리뷰 게시판",
+ "kept": 116,
+ "with_text": 116,
+ "analysed": 0,
+ "waiting": 116,
+ "channels": {
+  "store": 66,
+  "naverpay": 50
+ },
+ "first_day": "2024-09-14",
+ "last_day": "2026-12-21",
+ "last_7_days": 17,
+ "daily": [
+  {
+   "day": "2026-11-24",
+   "n": 1
+  },
+  {
+   "day": "2026-11-28",
+   "n": 2
+  },
+  {
+   "day": "2026-11-29",
+   "n": 1
+  },
+  {
+   "day": "2026-11-30",
+   "n": 3
+  },
+  {
+   "day": "2026-12-02",
+   "n": 2
+  },
+  {
+   "day": "2026-12-03",
+   "n": 1
+  },
+  {
+   "day": "2026-12-04",
+   "n": 1
+  },
+  {
+   "day": "2026-12-06",
+   "n": 1
+  },
+  {
+   "day": "2026-12-08",
+   "n": 2
+  },
+  {
+   "day": "2026-12-09",
+   "n": 1
+  },
+  {
+   "day": "2026-12-10",
+   "n": 3
+  },
+  {
+   "day": "2026-12-11",
+   "n": 3
+  },
+  {
+   "day": "2026-12-12",
+   "n": 1
+  },
+  {
+   "day": "2026-12-15",
+   "n": 1
+  },
+  {
+   "day": "2026-12-16",
+   "n": 3
+  },
+  {
+   "day": "2026-12-17",
+   "n": 6
+  },
+  {
+   "day": "2026-12-18",
+   "n": 3
+  },
+  {
+   "day": "2026-12-19",
+   "n": 2
+  },
+  {
+   "day": "2026-12-20",
+   "n": 2
+  },
+  {
+   "day": "2026-12-21",
+   "n": 1
+  }
+ ],
+ "monitored_kept": 109,
+ "monitored_board_total": 19681,
+ "sentiments": {},
+ "topics": [],
+ "groups": [
+  {
+   "product_no": "984",
+   "name": "필샷 백미 토너",
+   "monitored": true,
+   "kind": "토너·미스트",
+   "kept": 15,
+   "board_total": 16,
+   "stars": {
+    "5": 13,
+    "4": 2
+   },
+   "star_mean": 4.87,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2024-11-29",
+   "last_day": "2026-11-24"
+  },
+  {
+   "product_no": "942",
+   "name": "필샷 고마쥬 백미 앰플",
+   "monitored": true,
+   "kind": "세럼·앰플",
+   "kept": 15,
+   "board_total": 150,
+   "stars": {
+    "5": 14,
+    "3": 1
+   },
+   "star_mean": 4.87,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2024-09-14",
+   "last_day": "2026-12-09"
+  },
+  {
+   "product_no": "350",
+   "name": "아쿠아 이온 플라즈마 수분 크림",
+   "monitored": true,
+   "kind": "크림",
+   "kept": 15,
+   "board_total": 1128,
+   "stars": {
+    "5": 15
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2025-03-26",
+   "last_day": "2026-03-05"
+  },
+  {
+   "product_no": "147",
+   "name": "칼슘 볼륨 세럼",
+   "monitored": true,
+   "kind": "세럼·앰플",
+   "kept": 15,
+   "board_total": 217,
+   "stars": {
+    "5": 15
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2025-04-12",
+   "last_day": "2026-11-18"
+  },
+  {
+   "product_no": "34",
+   "name": "트라넥삼산(TX) 세럼 2.0",
+   "monitored": true,
+   "kind": "세럼·앰플",
+   "kept": 15,
+   "board_total": 2669,
+   "stars": {
+    "5": 13,
+    "3": 2
+   },
+   "star_mean": 4.73,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2025-04-23",
+   "last_day": "2026-11-20"
+  },
+  {
+   "product_no": "395",
+   "name": "칼슘 볼륨 멀티밤",
+   "monitored": true,
+   "kind": "크림",
+   "kept": 15,
+   "board_total": 991,
+   "stars": {
+    "5": 8,
+    "2": 1,
+    "4": 3,
+    "3": 3
+   },
+   "star_mean": 4.2,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-11-28",
+   "last_day": "2026-12-19"
+  },
+  {
+   "product_no": "607",
+   "name": "아이팔트 아이백 리프팅 크림 플러스",
+   "monitored": true,
+   "kind": "크림",
+   "kept": 15,
+   "board_total": 14506,
+   "stars": {
+    "5": 9,
+    "4": 3,
+    "3": 2,
+    "2": 1
+   },
+   "star_mean": 4.33,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-08",
+   "last_day": "2026-12-20"
+  },
+  {
+   "product_no": "1555",
+   "name": "필샷 코직애씨드 터메릭 세럼",
+   "monitored": true,
+   "kind": "세럼·앰플",
+   "kept": 2,
+   "board_total": 2,
+   "stars": {
+    "5": 2
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-01-14",
+   "last_day": "2026-09-04"
+  },
+  {
+   "product_no": "2437",
+   "name": "칼슘 본딩 2-STEP 하이드로겔 마스크",
+   "monitored": true,
+   "kind": "마스크",
+   "kept": 2,
+   "board_total": 2,
+   "stars": {
+    "5": 2
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-05-10",
+   "last_day": "2026-11-28"
+  },
+  {
+   "product_no": "520",
+   "name": "[최대 70% 할인] 본덱스 살롱 리모델링 클리닉&샴푸 2종",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "5": 1
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-17",
+   "last_day": "2026-12-17"
+  },
+  {
+   "product_no": "394",
+   "name": "칼슘 다크서클 커버 아이크림",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "5": 1
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-17",
+   "last_day": "2026-12-17"
+  },
+  {
+   "product_no": "2582",
+   "name": "[얼리블프 1+1]아이팔트 아이백 리프팅 크림 플러스",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "3": 1
+   },
+   "star_mean": 3.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-17",
+   "last_day": "2026-12-17"
+  },
+  {
+   "product_no": "2578",
+   "name": "[얼리블프 1+1]칼슘 볼륨 멀티밤",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "5": 1
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-18",
+   "last_day": "2026-12-18"
+  },
+  {
+   "product_no": "2595",
+   "name": "[주말특가][1+1] 본덱스 단백질 결합 리모델링 클리닉",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "3": 1
+   },
+   "star_mean": 3.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-18",
+   "last_day": "2026-12-18"
+  },
+  {
+   "product_no": "2609",
+   "name": "[499특가][탄력케어] 칼슘 볼륨 세럼 & 크림 & 다크서클 커버 아이크림 & 멀티밤",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "4": 1
+   },
+   "star_mean": 4.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-20",
+   "last_day": "2026-12-20"
+  },
+  {
+   "product_no": "2602",
+   "name": "[77타임딜][선착순100개]트라넥삼산(TX) 세럼 클렌저",
+   "monitored": false,
+   "kind": null,
+   "kept": 1,
+   "board_total": null,
+   "stars": {
+    "5": 1
+   },
+   "star_mean": 5.0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0,
+   "first_day": "2026-12-21",
+   "last_day": "2026-12-21"
+  },
+  {
+   "product_no": "2547",
+   "name": "리쥬 피디알엔 콜라겐 세럼",
+   "monitored": true,
+   "kind": "세럼·앰플",
+   "kept": 0,
+   "board_total": 0,
+   "analysed": 0,
+   "sentiments": {},
+   "topics": [],
+   "queue": 0
+  }
+ ],
+ "review_queue": {
+  "n": 0,
+  "reasons": {}
+ },
+ "aspects_proposed": 0,
+ "aspects_dropped": 0,
+ "korean_check": {
+  "low": 0,
+  "low_not_positive": 0,
+  "high": 0,
+  "high_not_negative": 0
+ },
+ "providers": [],
+ "cost_usd": 0.0,
+ "runs": [
+  {
+   "at": "2026-12-21T17:00:30.768429+00:00",
+   "added": 0,
+   "removed": 0,
+   "list_errors": 0,
+   "analysed": 0,
+   "analysis": "LOGIN_NEEDED",
+   "cost_usd": 0.0
+  }
+ ]
+}

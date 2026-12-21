@@ -1,0 +1,73 @@
+COMMAND: ['/home/airflow/anua-dbt-venv/bin/python', '/opt/anua/step4/replay_stage3.py', '/data/runs/airflow_7e529b8a1fe089ea1d88fe86/work', '2', '2026-12-07 09:00:00']
+[0m00:53:21  Running with dbt=1.12.8
+[0m00:53:21  Registered adapter: duckdb=1.11.1
+[0m00:53:21  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:53:22  Found 13 models, 15 data tests, 14 sources, 514 macros
+[0m00:53:22  
+[0m00:53:22  Concurrency: 2 threads (target='local')
+[0m00:53:22  
+[0m00:53:22  1 of 28 START sql table model bi_fixture.dim_fixture_scope ..................... [RUN]
+[0m00:53:22  2 of 28 START sql table model bi.mart_internal_readiness ....................... [RUN]
+[0m00:53:22  2 of 28 OK created sql table model bi.mart_internal_readiness .................. [[32mOK[0m in 0.07s]
+[0m00:53:22  1 of 28 OK created sql table model bi_fixture.dim_fixture_scope ................ [[32mOK[0m in 0.07s]
+[0m00:53:22  3 of 28 START sql table model bi.mart_marketing_search ......................... [RUN]
+[0m00:53:22  4 of 28 START sql table model bi.mart_sales_offer .............................. [RUN]
+[0m00:53:22  3 of 28 OK created sql table model bi.mart_marketing_search .................... [[32mOK[0m in 0.02s]
+[0m00:53:22  5 of 28 START sql table model bi.mart_scm_observation .......................... [RUN]
+[0m00:53:22  4 of 28 OK created sql table model bi.mart_sales_offer ......................... [[32mOK[0m in 0.03s]
+[0m00:53:22  6 of 28 START test raw_domain_values ........................................... [RUN]
+[0m00:53:22  5 of 28 OK created sql table model bi.mart_scm_observation ..................... [[32mOK[0m in 0.03s]
+[0m00:53:22  7 of 28 START test raw_key_unique .............................................. [RUN]
+[0m00:53:22  6 of 28 PASS raw_domain_values ................................................. [[32mPASS[0m in 0.03s]
+[0m00:53:22  8 of 28 START test raw_scope ................................................... [RUN]
+[0m00:53:22  7 of 28 PASS raw_key_unique .................................................... [[32mPASS[0m in 0.02s]
+[0m00:53:22  9 of 28 START test internal_readiness .......................................... [RUN]
+[0m00:53:22  8 of 28 PASS raw_scope ......................................................... [[32mPASS[0m in 0.01s]
+[0m00:53:22  10 of 28 START test public_mart_grains ......................................... [RUN]
+[0m00:53:22  9 of 28 PASS internal_readiness ................................................ [[32mPASS[0m in 0.01s]
+[0m00:53:22  11 of 28 START test public_reconciliation ...................................... [RUN]
+[0m00:53:22  10 of 28 PASS public_mart_grains ............................................... [[32mPASS[0m in 0.01s]
+[0m00:53:22  12 of 28 START sql table model bi_fixture.fact_source_coverage ................. [RUN]
+[0m00:53:22  11 of 28 PASS public_reconciliation ............................................ [[32mPASS[0m in 0.02s]
+[0m00:53:22  12 of 28 OK created sql table model bi_fixture.fact_source_coverage ............ [[32mOK[0m in 0.02s]
+[0m00:53:22  13 of 28 START test receipt_actual_count ....................................... [RUN]
+[0m00:53:22  13 of 28 PASS receipt_actual_count ............................................. [[32mPASS[0m in 0.01s]
+[0m00:53:22  14 of 28 START sql table model bi_fixture.fact_ads_daily ....................... [RUN]
+[0m00:53:22  15 of 28 START sql table model bi_fixture.fact_finance_daily ................... [RUN]
+[0m00:53:22  14 of 28 OK created sql table model bi_fixture.fact_ads_daily .................. [[32mOK[0m in 0.02s]
+[0m00:53:22  16 of 28 START sql table model bi_fixture.fact_inventory_daily ................. [RUN]
+[0m00:53:22  15 of 28 OK created sql table model bi_fixture.fact_finance_daily .............. [[32mOK[0m in 0.02s]
+[0m00:53:22  17 of 28 START sql table model bi_fixture.fact_sales_daily ..................... [RUN]
+[0m00:53:22  16 of 28 OK created sql table model bi_fixture.fact_inventory_daily ............ [[32mOK[0m in 0.02s]
+[0m00:53:22  17 of 28 OK created sql table model bi_fixture.fact_sales_daily ................ [[32mOK[0m in 0.02s]
+[0m00:53:22  18 of 28 START sql table model bi_fixture.mart_commerce_daily .................. [RUN]
+[0m00:53:22  18 of 28 OK created sql table model bi_fixture.mart_commerce_daily ............. [[32mOK[0m in 0.01s]
+[0m00:53:22  19 of 28 START test finance_reconciliation ..................................... [RUN]
+[0m00:53:22  20 of 28 START test fixture_coverage ........................................... [RUN]
+[0m00:53:22  19 of 28 PASS finance_reconciliation ........................................... [[32mPASS[0m in 0.01s]
+[0m00:53:22  21 of 28 START test fixture_grain .............................................. [RUN]
+[0m00:53:22  20 of 28 PASS fixture_coverage ................................................. [[32mPASS[0m in 0.02s]
+[0m00:53:22  22 of 28 START test fixture_reconcile_each_domain .............................. [RUN]
+[0m00:53:22  21 of 28 PASS fixture_grain .................................................... [[32mPASS[0m in 0.02s]
+[0m00:53:22  23 of 28 START test fixture_scenarios .......................................... [RUN]
+[0m00:53:22  22 of 28 PASS fixture_reconcile_each_domain .................................... [[32mPASS[0m in 0.02s]
+[0m00:53:22  24 of 28 START test null_semantics ............................................. [RUN]
+[0m00:53:22  23 of 28 PASS fixture_scenarios ................................................ [[32mPASS[0m in 0.02s]
+[0m00:53:22  25 of 28 START test origin_separation .......................................... [RUN]
+[0m00:53:22  24 of 28 PASS null_semantics ................................................... [[32mPASS[0m in 0.02s]
+[0m00:53:22  26 of 28 START sql table model bi_fixture.mart_channel_daily ................... [RUN]
+[0m00:53:22  25 of 28 PASS origin_separation ................................................ [[32mPASS[0m in 0.02s]
+[0m00:53:22  27 of 28 START sql table model bi_fixture.mart_quality_issues .................. [RUN]
+[0m00:53:22  26 of 28 OK created sql table model bi_fixture.mart_channel_daily .............. [[32mOK[0m in 0.03s]
+[0m00:53:22  28 of 28 START test channel_coverage ........................................... [RUN]
+[0m00:53:22  27 of 28 OK created sql table model bi_fixture.mart_quality_issues ............. [[32mOK[0m in 0.02s]
+[0m00:53:22  28 of 28 PASS channel_coverage ................................................. [[32mPASS[0m in 0.01s]
+[0m00:53:22  
+[0m00:53:22  Finished running 13 table models, 15 data tests in 0 hours 0 minutes and 0.41 seconds (0.41s).
+[0m00:53:22  
+[0m00:53:22  [32mCompleted successfully[0m
+[0m00:53:22  
+[0m00:53:22  Done. PASS=28 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=28
+
+Validated replay: 2 {'success': 13, 'pass': 15}
+SUCCESS

@@ -1,0 +1,26 @@
+{
+  "release_id": "airflow_19cc5faa2d48d080b93655f2",
+  "input_id": "5e1ca4733fb1d03147cb1133c91b1059529a71ed6ac0e8607b8f10ea76afd2f2",
+  "fixture_revision": 1,
+  "as_of_kst": "2026-12-06 09:00:00",
+  "snapshot_date": "2026-12-05",
+  "published_at_utc": "2026-12-07T00:48:25.069+00:00",
+  "previous_release_id": null,
+  "warehouse_sha256": "185170dfa233c43a900273f2d775d7795c43fed8a0c8a42b631bc9692f67621f",
+  "mart_sha256": {
+    "dim_fixture_scope.csv": "60e3af9fd0730e1a93790a356af386fea01ab998bd9720470a177fbdff4eac38",
+    "fact_ads_daily.csv": "5031df9480c13f6f67980cae13766dc216f03be98545184a72e3f2a31c8732aa",
+    "fact_finance_daily.csv": "b2cf36196a7697ae3bb0d756fe66fcd8d7aca450cd1c10151684e6625674055f",
+    "fact_inventory_daily.csv": "bc63cf796a75bbe783b22efe39162e15f0230f2f09b5bd12681914a9c2f63880",
+    "fact_sales_daily.csv": "b8fa4461a216dff3d56d4a31ed2a1544f420048d4405429be38903309b3b5cd3",
+    "fact_source_coverage.csv": "4fd4bdab52e34d379f666b135dd551023ae53c87e434ff5f2589869bb778d03b",
+    "mart_channel_daily.csv": "625b8cd653d595b74118306b23a6ffe1a0c4c7fc293201fd3d648c4c6d22a104",
+    "mart_commerce_daily.csv": "c92d5573648133813df38c909dd48e43ac4a7d3e0b4fe944901488f92126625d",
+    "mart_internal_readiness.csv": "a8ba206723b3c23f3e7fa6d53741e21ca7f853aa602f8cf85d2b4874a2f749ea",
+    "mart_marketing_search.csv": "5391917c47cbeedb681c31836e34cc77ff03910e5455dd40c845d8119e34fb1c",
+    "mart_quality_issues.csv": "053e087187bbc9bf4f740f8b464d7c5a3fd1081dc92865c2de29ca07fd14abb8",
+    "mart_sales_offer.csv": "67ca1552cf8854deaaad6d7c65a2a6ebce99bea67ab4c90d355d6169216d2691",
+    "mart_scm_observation.csv": "e9e572409ac69e6047d860e5ddaab52062a49337db81e34027dacbb72ee56700"
+  },
+  "origin": "PUBLIC_ARCHIVE_AND_SYNTHETIC_FIXTURE"
+}

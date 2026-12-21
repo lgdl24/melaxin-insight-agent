@@ -1,0 +1,124 @@
+{
+ "origin": "WEEKLY_BRIEFING",
+ "generated_at": "2026-12-21T17:01:36.853491+00:00",
+ "week": "2026-W52",
+ "base_day": "2026-12-22",
+ "rules": [
+  {
+   "key": "discount_shift",
+   "label": "할인율 급변",
+   "rule": "같은 상품의 표시 할인율이 7일 안에 10%p 이상 바뀜(정가를 확인한 상품만)"
+  },
+  {
+   "key": "stock_change",
+   "label": "품절 전환",
+   "rule": "같은 상품의 구매 가능 표시가 7일 안에 바뀜"
+  },
+  {
+   "key": "rating_drop",
+   "label": "평점 하락",
+   "rule": "표시 리뷰가 10개 이상인 상품의 표시 평점이 7일 안에 0.1 이상 내려감"
+  },
+  {
+   "key": "review_pace",
+   "label": "리뷰 속도 변화",
+   "rule": "자사 상품의 최근 7일 새 리뷰가 앞선 28일의 주 평균보다 2배 이상 많고 3건 이상이거나, 주 평균 2건 이상이던 상품에 새 리뷰가 0건. 모은 리뷰가 35일 전까지 닿지 않는 상품은 판정하지 않음"
+  },
+  {
+   "key": "complaint",
+   "label": "리뷰 불만 집중",
+   "rule": "최근 30일 자사 리뷰에서 한 상품의 같은 주제 부정 언급이 2건 이상"
+  },
+  {
+   "key": "ingredient_interest",
+   "label": "성분 관심 급등",
+   "rule": "성분 위키백과 조회 수의 최근 7일 합이 앞선 7일보다 25% 이상 늘고 300회 이상"
+  },
+  {
+   "key": "discount_gap",
+   "label": "경쟁 대비 할인 격차",
+   "rule": "같은 상품군에서 자사 평균 할인율과 경쟁 평균 할인율이 15%p 이상 차이남(정가를 확인한 상품만)"
+  },
+  {
+   "key": "youtube_complaint",
+   "label": "YouTube 불만 집중",
+   "rule": "승인한 영상의 최근 30일 댓글에서 같은 주제 부정 언급이 3건 이상"
+  }
+ ],
+ "coverage": {
+  "no_history": 18,
+  "pace_window_short": 2
+ },
+ "cards": [
+  {
+   "id": "2026-W52:discount_gap:크림",
+   "week": "2026-W52",
+   "rule": "discount_gap",
+   "label": "경쟁 대비 할인 격차",
+   "scope": "own",
+   "facts": {
+    "kind": "크림",
+    "own_avg_discount_pct": 50.6,
+    "competitor_avg_discount_pct": 34.3,
+    "gap_pp": 16.3,
+    "own_products": 3,
+    "competitor_products": 2,
+    "day": "2026-12-22"
+   },
+   "evidence": [
+    {
+     "label": "닥터멜락신 아쿠아 이온 플라즈마 수분 크림",
+     "url": "https://melaxin.com/product/detail.html?product_no=350"
+    },
+    {
+     "label": "닥터멜락신 칼슘 볼륨 멀티밤",
+     "url": "https://melaxin.com/product/detail.html?product_no=395"
+    },
+    {
+     "label": "닥터멜락신 아이팔트 아이백 리프팅 크림 플러스",
+     "url": "https://melaxin.com/product/detail.html?product_no=607"
+    },
+    {
+     "label": "아누아 PDRN 히알루론산 100 수분 크림",
+     "url": "https://anua.kr/product/detail.html?product_no=402"
+    },
+    {
+     "label": "메디큐브 PDRN 히알루로닉 수분크림",
+     "url": "https://themedicube.co.kr/product/detail.html?product_no=1896"
+    }
+   ],
+   "title": "크림 할인율, 경쟁보다 깊음",
+   "summary": "크림 상품군의 자사 평균 할인율은 50.6%, 경쟁 평균은 34.3%입니다.",
+   "action": "가격 정책상 의도한 차이인지 확인하고, 행사 일정과 함께 검토해 주세요.",
+   "writer": "template",
+   "blocked_reason": null,
+   "active": true,
+   "facts_hash": "e7c3f8712d42075e",
+   "created_at": "2026-12-21T17:01:36.850903+00:00",
+   "updated_at": "2026-12-21T17:01:36.850903+00:00"
+  }
+ ],
+ "runs": [
+  {
+   "at": "2026-12-21T17:01:36.850903+00:00",
+   "status": "OK",
+   "week": "2026-W52",
+   "base_day": "2026-12-22",
+   "found": 1,
+   "written": 1,
+   "coverage": {
+    "no_history": 18,
+    "pace_window_short": 2
+   },
+   "provider": "claude-cli:haiku",
+   "calls": 1,
+   "cost_usd": 0.0,
+   "ai": 0,
+   "blocked": 0,
+   "template": 1,
+   "problems": [
+    "호출 실패 ProviderError"
+   ]
+  }
+ ]
+}

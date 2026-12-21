@@ -1,0 +1,24 @@
+<header class="head">
+  <h1>닥터멜락신과 비교 브랜드의 공식몰 가격을 나란히 봅니다</h1>
+  <p class="lede">닥터멜락신 한국 공식몰과 같은 상품군을 파는 비교 브랜드 공식몰의 표시 가격, 재고, 평점을 같은 날 같은 방식으로 읽습니다. 한국 시장 비교이며, 미국 채널 가격은 허용된 원천을 확보하기 전까지 미연결입니다. 쿠폰, 적립금, 증정 구성은 표시가에 없어 실제 결제가와 다를 수 있습니다.</p>
+  <ul class="jump" aria-label="이 페이지의 섹션">
+    <li><a href="#groups">상품군별 비교</a></li>
+    <li><a href="#own">공식몰 가격·재고·평점</a></li>
+  </ul>
+</header>
+
+<section class="sec" id="groups" aria-labelledby="h-groups">
+  <div class="sec-head"><h2 id="h-groups">상품군별 비교</h2><span class="st real" id="st-groups">실제 공개 데이터</span><div class="tools"><button class="ghost" type="button" data-copy="groups">링크 복사</button></div></div>
+  <p class="sub">아래 상품을 상품군으로 묶어 닥터멜락신과 경쟁 브랜드를 나란히 놓습니다. 막대는 정가를 읽은 상품의 평균 표시 할인율입니다. 판매가는 용량이 달라 단순 비교할 수 없고, 평균 할인율은 정가를 읽은 상품만으로 계산합니다. 올리브영, 쿠팡, Qoo10 같은 다른 채널의 가격은 아닙니다.</p>
+  <div id="groupInsight"></div>
+  <details class="fold"><summary>상품군·브랜드별 표 <span class="n" data-n="groupTable"></span></summary><div class="body"><div class="scroll"><table id="groupTable"></table></div></div></details>
+</section>
+
+<section class="sec" id="own" aria-labelledby="h-own">
+  <div class="sec-head"><h2 id="h-own">공식몰 가격·재고·평점</h2><span class="st real" id="st-own">실제 공개 데이터</span><div class="tools"><button class="ghost" type="button" data-allcsv>전체 날짜 CSV</button><button class="ghost" type="button" data-copy="own">링크 복사</button></div></div>
+  <p class="sub">닥터멜락신(자사)과 아누아, 메디큐브, 토리든(경쟁) 한국 공식몰 상품 페이지에 표시된 정가, 판매가, 재고 상태, 평균 평점, 리뷰 수입니다. 비교 상품은 닥터멜락신 상품과 같은 상품군(세럼·앰플, 크림, 토너·미스트)으로 골랐고, 마스크는 아직 비교 상품이 없습니다. 메디큐브 운영사 에이피알은 2026-11-26 브랜드501 지분 87.3% 인수 계약을 맺었습니다. 2026-12-31 종결 예정인 이 거래가 끝나면 같은 그룹 브랜드가 되므로, 메디큐브는 경쟁 상대이면서 상품·예산 중복을 살필 대상으로 봅니다. 리뷰 본문과 작성자 정보는 수집하지 않고, 표시 리뷰 수의 변화를 새로 작성된 리뷰 건수로 단정하지 않습니다.</p>
+  <dl class="figs" id="ownFigs"></dl>
+  <div class="empty" id="ownEmpty" hidden><b>데이터 부족</b>: 아직 공식몰 관측이 없습니다.</div>
+  <details class="fold"><summary>상품별 가격·재고·평점 표 <span class="n" data-n="ownTable"></span></summary><div class="body"><div class="filters" style="margin-top:12px"><label>구분<select id="ownRole"><option value="ALL">전체</option><option value="own">자사</option><option value="competitor">경쟁</option></select></label></div><div class="scroll"><table id="ownTable"></table></div></div></details>
+  <details class="how"><summary>수집 범위와 근거</summary><div class="body"><div>네 몰 모두 robots.txt가 상품 페이지 접근을 막지 않습니다. 비교 브랜드 세 곳은 이용약관에 열람이나 자동 접근을 금지하는 조항이 없었습니다(2026-12-09 확인). 닥터멜락신 몰은 2026-12-22에 확인했는데, 이용약관 화면에 개인정보처리방침만 나와 약관 조항 자체는 확인하지 못했습니다. 그래서 가격·재고·평점처럼 화면에 공개된 사실만 2초 간격으로 읽고, 이미지와 상세 설명은 복제하지 않으며, 운영사가 요청하면 멈춥니다. 요청에는 이 프로젝트를 밝히는 이름을 씁니다. 아누아·메디큐브 해외몰은 약관이 로봇 접근을 금지하고, 올리브영은 robots.txt가 막고 약관이 사전 동의를 요구해 수집하지 않습니다. Target은 약관이 스크래핑을 금지해 수집하지 않습니다.</div></div></details>
+</section>

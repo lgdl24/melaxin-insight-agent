@@ -1,0 +1,37 @@
+name: Refresh public strategy signals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 21 * * *'
+  push:
+    paths:
+      - '.github/workflows/strategy-refresh.yml'
+      - 'tools/strategy_refresh.py'
+permissions:
+  contents: write
+concurrency:
+  group: strategy-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Query only public aggregate APIs
+        run: python tools/strategy_refresh.py strategy-live.json
+      - name: Validate and publish JSON
+        run: |
+          python -c "import json; d=json.load(open('strategy-live.json')); assert d['origin']=='OPEN_STRATEGY_SIGNALS' and d['scope']=='DR_MELAXIN'; assert all(all(set(r)=={'day','value'} for r in s['rows']) for s in d['series'].values()); print(d['status'],{k:v['status'] for k,v in d['series'].items()})"
+          git diff --stat -- strategy-live.json
+          if ! git diff --quiet -- strategy-live.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add strategy-live.json
+            git commit -m "Refresh public market signal observations"
+            git pull --rebase
+            git push
+          fi

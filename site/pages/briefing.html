@@ -1,0 +1,41 @@
+<header class="head">
+  <p><span class="st real" id="st-brief">실제 공개 데이터와 자사 리뷰</span></p>
+  <h1>닥터멜락신 퍼포먼스 마케팅 에이전트</h1><h2 id="briefTitle">이번 주 브리핑</h2>
+  <p class="lede">가격·재고·고객 반응·성분 관심의 변화를 찾아 근거와 함께 제안합니다. 숫자는 코드가 계산하고, 확정은 사람이 합니다.</p>
+  <div class="ctx">
+    <a href="./market.html"><span>닥터멜락신 핵심 시장</span><b>미국 80% 이상</b><small>2026년 2월 보도에 실린 회사 설명이며, 이 도구가 잰 값이 아닙니다.</small><em>핵심 시장 및 동적 신호 보기 →</em></a>
+    <a href="./reviews.html#import"><span>직접 리뷰 검증</span><b>승인 파일을 직접 입력</b><small>정적 데이터는 모델 검증 전용으로 격리합니다.</small><em>데이터 입력 및 평가 →</em></a>
+  </div>
+</header>
+
+<section class="sec" id="cards" aria-labelledby="h-cards">
+  <div class="sec-head"><h2 id="h-cards">이번 주 제안</h2><span class="st none" id="st-cards">검토 대기</span><div class="tools"><button class="ghost" type="button" data-copy="cards">링크 복사</button></div></div>
+  <p class="sub" id="cardsNote"></p>
+  <dl class="figs" id="briefFigs"></dl>
+  <div id="briefNotes"></div>
+  <div class="qbar"><div class="seg" id="cardSeg" role="group" aria-label="판단 상태로 거르기"><span class="thumb"></span></div><p class="fine">줄을 누르면 근거와 판단 칸이 열립니다. 판단을 남기면 다음 검토 대기 카드가 열립니다.</p></div>
+  <div class="queue" id="cardList"></div>
+  <div class="empty" id="cardsEmpty" hidden></div>
+  <details class="how"><summary>카드가 만들어지는 순서</summary><div class="body"><div><p>브리핑은 닥터멜락신 한국 공식몰 가격·재고·평점과 리뷰, 성분 관심에서 미리 정한 기준을 넘은 변화를 카드로 제안합니다.</p><p>최신화 버튼을 누르면 공개 원천을 수집하고 dbt 검사를 통과한 발행본과 모아 둔 닥터멜락신 공식몰 리뷰에 감지 기준을 적용합니다. 기준을 넘은 변화마다 코드가 숫자를 계산해 카드의 사실 칸을 채웁니다. 채택한 AI 모델은 그 사실만 받아 제목, 두 문장 설명, 제안 한 줄을 씁니다. 문장 속 숫자를 모두 사실 칸과 대조해 하나라도 다르면 한 번 다시 쓰게 하고, 그래도 다르면 그 문장을 버리고 코드가 쓴 문장으로 바꾼 뒤 그렇게 표시합니다. 반려하거나 보류할 때 남긴 메모는 다음 카드를 쓸 때 모델에 함께 전달합니다. 리뷰 근거는 원문 대신 공식몰 리뷰 페이지 링크로만 붙입니다.</p></div></div></details>
+</section>
+
+<section class="sec records" id="records" aria-labelledby="h-records">
+  <div class="sec-head"><h2 id="h-records">판단 기록과 감지 기준</h2><div class="tools"><button class="ghost" type="button" data-copy="confirmed" id="recCopy">링크 복사</button></div></div>
+  <div class="seg" id="recSeg" role="tablist" aria-label="기록 고르기"><span class="thumb"></span><button type="button" data-v="confirmed" aria-selected="true">확정 인사이트<span class="n" id="nConfirmed"></span></button><button type="button" data-v="rejected" aria-selected="false">반려·보류<span class="n" id="nRejected"></span></button><button type="button" data-v="rules" aria-selected="false">감지 기준<span class="n" id="nRules"></span></button><button type="button" data-v="runs" aria-selected="false">최근 실행<span class="n" id="nRuns"></span></button></div>
+  <div id="confirmed">
+    <p class="sub"><span class="st real">사람이 승인</span>사람이 승인한 카드만 쌓입니다. 주가 바뀌어도 남습니다.</p>
+    <div class="scroll"><table id="confirmedTable"></table></div>
+  </div>
+  <div id="rejected" hidden>
+    <p class="sub">반려나 보류한 카드와 그 이유입니다. 이 메모는 다음 브리핑을 쓸 때 모델에 전달됩니다.</p>
+    <div class="scroll"><table id="rejectedTable"></table></div>
+  </div>
+  <div id="rules" hidden>
+    <p class="sub">기준은 코드에 고정해 두었고, 이번 주 데이터를 보고 바꾸지 않습니다. 같은 상품의 7일 전 관측이 없으면 변화 규칙은 판정하지 않고 그 수를 따로 셉니다.</p>
+    <div class="scroll"><table id="rulesTable"></table></div>
+  </div>
+  <div id="runs" hidden>
+    <p class="sub">최신화할 때마다 브리핑을 만든 기록입니다. 찾은 카드, AI 문장의 숫자 검사 결과, 모델 비용을 남깁니다.</p>
+    <div class="scroll"><table id="runsTable"></table></div>
+  </div>
+</section>

@@ -1,0 +1,32 @@
+<header class="head">
+  <p><span class="st real">실제 공개 데이터</span></p>
+  <h1 id="heroTitle">성분 관심 변화를 불러오는 중입니다</h1>
+  <p class="lede" id="heroLede">공개 성분 문서 열람은 시장 구매 의도가 아니며, 핵심 시장 탭의 보조 참고값입니다.</p>
+  <ul class="jump" aria-label="이 페이지의 섹션">
+    <li><a href="#signals">부서별 확인 사항</a></li>
+    <li><a href="#ingredients">제품 성분 정보 탐색</a></li>
+  </ul>
+</header>
+
+<section class="sec" id="signals" aria-labelledby="h-signals">
+  <div class="sec-head"><h2 id="h-signals">부서별 확인 사항</h2><div class="tools"><button class="ghost" type="button" data-copy="signals">링크 복사</button></div></div>
+  <p class="sub">오늘 발행된 공개 데이터에서 부서별로 먼저 확인할 일입니다. 숫자는 모두 아래 표와 경쟁·가격, 고객 리뷰 페이지의 같은 발행본에서 계산합니다. 공개 데이터만으로 판단할 수 없는 부분은 필요한 사내 데이터를 함께 적었습니다.</p>
+  <div id="signalList" class="finds"></div>
+</section>
+
+<section class="sec" id="ingredients" aria-labelledby="h-ingredients">
+  <div class="sec-head"><h2 id="h-ingredients">제품 성분 정보 탐색</h2><span class="st real">실제 공개 데이터</span><div class="tools"><button class="ghost" type="button" data-copy="ingredients">링크 복사</button></div></div>
+  <p class="sub">영어 위키백과 성분 문서 조회이며, 닥터멜락신 모니터링 상품 이름에 들어간 성분 5개를 봅니다. 터메릭(강황)과 칼슘 문서는 식품·건강 관심이, 트라넥삼산 문서는 의약품 관심이 함께 섞입니다. 위 칸은 성분마다 최근 7일과 직전 7일을 비교한 값이고, 누르면 그래프에서 그 성분을 강조합니다. 한국이나 일본 소비자의 검색이 아니라 성분에 대한 전반적인 관심 흐름을 보는 참고 지표입니다.</p>
+  <div class="overview ings" id="legend" role="group" aria-label="성분별 최근 7일 변화, 누르면 그래프에서 강조"></div>
+  <div class="filters">
+    <label>기간<select id="range"><option value="7">최근 7일</option><option value="30" selected>최근 30일</option><option value="90">최근 90일</option><option value="custom">직접 선택</option></select></label>
+    <label>시작일<input id="from" type="date"></label>
+    <label>종료일<input id="to" type="date"></label>
+    <label>성분<select id="topic"></select></label>
+  </div>
+  <div class="chart" id="trend" role="img" aria-describedby="trendDesc"></div>
+  <p class="fine" id="trendDesc"></p>
+  <details class="fold"><summary>성분별 위키백과 문서와 관련 상품 표 <span class="n" data-n="topicTable"></span></summary><div class="body"><div class="scroll"><table id="topicTable"></table></div></div></details>
+  <details class="fold"><summary>날짜별 조회 표 <span class="n" data-n="trendTable"></span></summary><div class="body"><div class="scroll"><table id="trendTable"></table></div></div></details>
+  <details class="how"><summary>데이터 설명</summary><div class="body"><div>위키미디어 Pageviews API의 영어 위키백과 사용자 조회입니다. 정보 탐색 관심을 보여 줄 뿐 제품 수요, 구매, 판매량을 뜻하지 않습니다. 매번 최근 90일을 다시 받아 dbt 검사를 통과한 결과만 반영합니다. 국내 검색 관심(네이버 데이터랩)과 일본 쇼핑몰 지표는 API 키 발급 뒤에 붙일 후보입니다.</div></div></details>
+</section>

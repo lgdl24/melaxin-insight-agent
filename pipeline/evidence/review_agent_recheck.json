@@ -1,0 +1,163 @@
+{
+  "generated_at": "2026-12-09T12:00:11+00:00",
+  "origin": "LICENSED_HISTORICAL_SAMPLE",
+  "dataset": {
+    "source": "https://huggingface.co/datasets/happyendpoint/sephora-us-product-reviews",
+    "provider": "Happy Endpoint / Sephora US",
+    "edition": "November 2026",
+    "sha256": "fe873d0fb472083dbd7b1fe2c71b3b186a4a005728ddd200342c1ac787a78038",
+    "terms": "자체 분석과 집계·시각화 공개 허용, 개별 리뷰 원문 재배포 금지. 이 파일에는 원문이 없습니다."
+  },
+  "sample": {
+    "n": 90,
+    "seed": 20261209,
+    "by_rating": {
+      "1~2점": 35,
+      "3점": 20,
+      "4~5점": 35
+    },
+    "polar": 68,
+    "products": 8,
+    "locales": {
+      "en_US": 75,
+      "en_CA": 14,
+      "fr_CA": 1
+    },
+    "rerun": 30,
+    "brands": [
+      "CLINIQUE",
+      "Murad",
+      "point of view.",
+      "Sulwhasoo",
+      "Sunday Riley",
+      "Tatcha",
+      "The Ordinary",
+      "Kiehl's Since 1851"
+    ]
+  },
+  "reference": "감성 기준은 리뷰 작성자 본인이 매긴 별점과 추천 여부입니다. 1~2점이면서 추천하지 않음은 부정, 4~5점이면서 추천함은 긍정으로 보고, 3점과 둘이 엇갈리는 리뷰는 정확도에서 뺐습니다. 주제는 사람 정답이 아직 없어 정확도가 아니라 제공자 사이 일치도로만 봅니다.",
+  "thresholds": [
+    {
+      "key": "coverage",
+      "label": "분석 완료율",
+      "op": ">=",
+      "value": 0.98,
+      "why": "실패한 리뷰가 많으면 집계가 한쪽으로 쏠립니다."
+    },
+    {
+      "key": "grounding",
+      "label": "근거 인용 일치율",
+      "op": ">=",
+      "value": 0.95,
+      "why": "근거로 낸 문장이 원문에 그대로 있어야 사람이 확인할 수 있습니다."
+    },
+    {
+      "key": "polarity",
+      "label": "평점 방향 균형 정확도",
+      "op": ">=",
+      "value": 0.85,
+      "why": "낮은 평점과 높은 평점 리뷰를 각각 맞힌 비율의 평균입니다."
+    },
+    {
+      "key": "opposite",
+      "label": "평점과 반대 방향 오류율",
+      "op": "<=",
+      "value": 0.03,
+      "why": "1~2점 리뷰를 긍정으로, 4~5점 리뷰를 부정으로 읽는 실수는 보고서를 뒤집습니다."
+    },
+    {
+      "key": "stability",
+      "label": "재실행 감성 일치율",
+      "op": ">=",
+      "value": 0.9,
+      "why": "같은 리뷰를 다시 돌렸을 때 결과가 바뀌면 주간 비교가 흔들립니다."
+    },
+    {
+      "key": "cost_per_1k",
+      "label": "1천 건당 비용(USD)",
+      "op": "<=",
+      "value": 2.0,
+      "why": "월 1만 건 분석에 20달러 이내를 가정했습니다."
+    }
+  ],
+  "providers": [
+    {
+      "provider": "claude-cli:haiku",
+      "label": "Claude Haiku",
+      "metrics": {
+        "n": 90,
+        "ok": 90,
+        "failed": 0,
+        "skipped": 0,
+        "coverage": 1.0,
+        "first_try_problems": 0,
+        "retries": 0,
+        "calls": 9,
+        "polar_n": 68,
+        "polarity": 0.9118,
+        "recall_low": 0.9706,
+        "recall_high": 0.8529,
+        "opposite": 0.0,
+        "polar_outcomes": {
+          "correct": 62,
+          "mixed": 6
+        },
+        "three_star": {
+          "복합": 11,
+          "부정": 8,
+          "긍정": 1
+        },
+        "aspects_proposed": 219,
+        "aspects_dropped": 0,
+        "grounding": 1.0,
+        "aspects_per_review": 2.36,
+        "topic_share": {
+          "hydration": 0.311,
+          "texture": 0.2,
+          "irritation": 0.356,
+          "efficacy": 0.6,
+          "scent": 0.167,
+          "packaging": 0.078,
+          "value": 0.222,
+          "repurchase": 0.233,
+          "skin_fit": 0.122,
+          "makeup": 0.056,
+          "color": 0.011,
+          "wear": 0.0,
+          "delivery": 0.0
+        },
+        "rating_conflicts": 0,
+        "queue": 0,
+        "cost_usd": 0.0247,
+        "cost_per_1k": 0.223,
+        "seconds_per_review": 1.46,
+        "wall_seconds": 36.75,
+        "models": [
+          "claude-haiku-5-5"
+        ],
+        "stability": 0.9333,
+        "topic_stability": 0.9361,
+        "rerun_n": 30,
+        "rerun_cost_usd": 0.0046
+      },
+      "failures": {
+        "뚜렷한 평점인데 복합": 6
+      },
+      "errors": [],
+      "pass": {
+        "coverage": true,
+        "grounding": true,
+        "polarity": true,
+        "opposite": true,
+        "stability": true,
+        "cost_per_1k": true
+      }
+    }
+  ],
+  "agreement": [],
+  "adopted": "claude-cli:haiku",
+  "decision": "Claude Haiku: 여섯 기준을 모두 통과한 제공자 중 1천 건당 비용이 가장 낮습니다.",
+  "budget_usd": 0.2,
+  "spent_usd": 0.0247,
+  "detail_dir": "state/review_eval/20261209T115920Z"
+}
