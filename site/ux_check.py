@@ -168,7 +168,8 @@ with sync_playwright() as p:
     if page.evaluate("JSON.parse(document.getElementById('d-own').textContent).analysed"):
         ring = page.locator('#ownRing')
         check('Bklit UI ring chart: one ring per sentiment, centre shows the analysed total, legend matches', ring.locator('svg').count() >= 1 and page.locator('#ownRingLegend li').count() == 4
-              and '분석한 리뷰' in ring.inner_text() and '건' in ring.get_attribute('aria-label'), ring.inner_text())
+              and '분석한 리뷰' in ring.inner_text() and '긍정' in ring.get_attribute('aria-label') and 'NaN' not in ring.inner_html(), ring.inner_text())
+        check('ring legend counts add up to the analysed reviews', page.evaluate("[...document.querySelectorAll('#ownRingLegend b')].reduce((s, b) => s + parseInt(b.textContent.replace(/,/g, '')), 0) === JSON.parse(document.getElementById('d-own').textContent).analysed"))
     check('per-product reaction: a sentiment bar for each monitored product, the rest folded', page.locator('#ownReact .reacts .react:not(.react-h)').count() == 10
           and page.locator('#ownReact .reacts .sbar').count() == 10 and page.locator('#ownReact details.more .react').count() == (own - 10 if page.evaluate("JSON.parse(document.getElementById('d-own').textContent).analysed") else 0), own)
     check('number tables are folded but counted', not page.locator('#ownTable').is_visible() and page.locator('#own details.fold summary').inner_text().count('행') == 2)
