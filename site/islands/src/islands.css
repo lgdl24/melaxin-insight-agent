@@ -1,0 +1,21 @@
+/* Tailwind for the vendored Bklit UI and Kokonut UI components only. No preflight: the site keeps its own base
+   styles. Utilities are left unlayered so their classes beat the site's element rules (p, h3), and the few resets
+   below use :where() so any utility still wins over them. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css";
+@source "./vendor";
+@source "./islands.tsx";
+/* The site is light only: never switch these components to their dark styles. */
+@custom-variant dark (&:where(.never-dark, .never-dark *));
+
+:where(.island) :where(button) { border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+:where(.island) :where(p, ul, h3) { margin: 0; padding: 0; list-style: none; }
+:where(.island) :where(svg) { display: block; }
+
+.island {
+  --chart-background: var(--paper);
+  --chart-foreground: var(--ink);
+  --chart-foreground-muted: var(--muted);
+  --chart-label: var(--ink-2);
+  --border: var(--wash);
+}

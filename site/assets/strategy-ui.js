@@ -41,7 +41,9 @@ function market(){
   $('marketCoverage').replaceChildren(metric('우선 시장','미국','브랜드 매출 80% 이상, 회사 설명'),metric('브랜드 기사 조회 성공',num(ss.filter(([k,v])=>k.startsWith('news/')&&['OK','PARTIAL','NO_MATCHES'].includes(v.status)).length)+' / '+ss.filter(([k])=>k.startsWith('news/')).length,'이번 실행 · 매체 소재국, 수요 아님'),metric('성분 문서 관측',num(ss.filter(([k,v])=>k.startsWith('wiki/')&&v.rows?.length).length)+' / '+ss.filter(([k])=>k.startsWith('wiki/')).length,'글로벌 보조 지표'));
   $('freshness').textContent='닥터멜락신 공개 데이터 · '+(d.checked_at?new Date(d.checked_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'미실행')+' KST';
   $('marketLast').textContent='최근 실행 '+(d.checked_at?new Date(d.checked_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' KST':'미실행')+' · 실패 시 이전 데이터 보존';
+  const sparkDraw=()=>{if(window.Fx)Fx.drawOnView($('marketSignals'),document.querySelectorAll('#marketSignals svg.spark-mini path'),{duration:700,gap:60});};
   table('marketSignals',['신호','상태','최근 추이','실제 관측일 수','마지막 성공','최근 7일','직전 7일','변화율'],ss.map(([k,v])=>[seriesKey(k),status[v.status]||v.status,spark(v.rows,v.status==='OK'),num(v.rows?.length||0),v.last_success_at?new Date(v.last_success_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'—',num(v.week?.current),num(v.week?.prior),v.week?.change_pct==null?'—':num(v.week.change_pct)+'%']));
+  sparkDraw();
   const selected=$('marketSeries').value;$('marketSeries').replaceChildren(...ss.map(([k])=>{const o=make('option',seriesKey(k));o.value=k;return o;}));if(ss.some(([k])=>k===selected))$('marketSeries').value=selected;
   history();
   const alerts=$('marketAlerts');alerts.replaceChildren();let count=0;

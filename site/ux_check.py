@@ -107,12 +107,18 @@ with sync_playwright() as p:
     notes = page.locator('#signalList').inner_text()
     check('department notes: right Korean particles, no pointer to the removed tab', '은(는)' not in notes and '크림는' not in notes and '앰플는' not in notes and '지표와 검증' not in notes, notes[:300])
     check('hero number ends at the data value', page.locator('#heroTitle .num').first.inner_text() not in ('+0.0%', ''))
+    card = page.locator('#interestCard')
+    check('Kokonut UI metric card: three periods, five ingredients, a 7-day comparison', page.locator('#interestRow').is_visible() and card.locator('button', has_text='14일').count() == 1
+          and card.locator('li button').count() == 5 and '직전 7일 대비' in card.inner_text(), card.inner_text()[:120])
+    card.locator('button', has_text='14일').click(); page.wait_for_timeout(700)
+    check('metric card period switch compares with the previous 14 days', '직전 14일 대비' in card.inner_text() and card.locator('button[aria-pressed="true"]', has_text='14일').count() == 1)
     check('Anua search and Olive Young sale sections are gone', page.locator('#search, #sale, #listing, #mist, #collector').count() == 0 and '아누아 검색' not in page.content())
     check('one tile per Dr. Melaxin ingredient with its 7-day change', page.locator('#legend button').count() == 5 and page.locator('#legend button b').count() == 5 and all('%' in t or '비교 불가' in t for t in page.locator('#legend button b').all_inner_texts()))
     page.locator('#ingredients').scroll_into_view_if_needed(); page.wait_for_timeout(1200)
     second = page.locator('#legend button').nth(1); name = second.locator('.nm').inner_text()
     second.click(); page.wait_for_timeout(1000)
     check('tile click focuses that ingredient in the chart', page.locator('#legend button[aria-pressed="true"] .nm').inner_text() == name and page.locator('#trend text.lbl').text_content() == name, name)
+    page.locator('#trend').scroll_into_view_if_needed(); page.wait_for_timeout(200)   # the metric card above pushes the chart down
     box = page.locator('#trend svg').bounding_box()
     page.mouse.move(box['x'] + box['width'] * .5, box['y'] + box['height'] * .5); page.wait_for_timeout(250)
     tip = page.locator('#trend .tip').inner_text()
@@ -138,6 +144,8 @@ with sync_playwright() as p:
     check('scope note says the store terms could not be confirmed and names an excluded source', '확인하지 못했습니다' in page.locator('#own details.how').text_content() and '스크래핑' in page.locator('#own details.how').text_content())
     check('comparison first: one bar block per product group, own brand first, tables folded', page.locator('.sec').first.get_attribute('id') == 'groups' and page.locator('#groupInsight .kb').count() >= 3
           and all(b.locator('.kb-row').first.get_attribute('class').endswith('own') for b in page.locator('#groupInsight .kb').all()) and not page.locator('#ownTable').is_visible() and not page.locator('#groupTable').is_visible())
+    page.locator('#groupInsight').scroll_into_view_if_needed(); page.wait_for_timeout(1800)
+    check('Anime.js bars end at their full width once in view', page.evaluate("[...document.querySelectorAll('#groupInsight .kb-track i')].every(i => { const t = getComputedStyle(i).transform; return t === 'none' || t.startsWith('matrix(1,'); })"))
     page.locator('#own details.fold summary').click(); page.wait_for_timeout(200)
     page.select_option('#ownRole', 'own'); page.wait_for_timeout(200)
     check('role filter keeps only own products', page.locator('#ownTable tbody tr').count() == 10 and set(page.locator('#ownTable tbody tr td:nth-child(2)').all_inner_texts()) == {'닥터멜락신'})
@@ -157,6 +165,10 @@ with sync_playwright() as p:
     check('daily review table shows only Dr. Melaxin products, thin ones held', page.locator('#dailyTable tbody tr').count() == 10 and page.locator('#dailyTable td', has_text='해석 보류').count() >= 1 and 'melaxin.com' in page.locator('#srcDaily').inner_text())
     own = page.locator('#ownTable tbody tr').count()
     check('store review section lists every monitored product with counts', own >= 10 and page.locator('#ownFigs .fig').count() == 4 and page.locator('#ownTable td', has_text='모니터링').count() == 10, own)
+    if page.evaluate("JSON.parse(document.getElementById('d-own').textContent).analysed"):
+        ring = page.locator('#ownRing')
+        check('Bklit UI ring chart: one ring per sentiment, centre shows the analysed total, legend matches', ring.locator('svg').count() >= 1 and page.locator('#ownRingLegend li').count() == 4
+              and '분석한 리뷰' in ring.inner_text() and '건' in ring.get_attribute('aria-label'), ring.inner_text())
     check('per-product reaction: a sentiment bar for each monitored product, the rest folded', page.locator('#ownReact .reacts .react:not(.react-h)').count() == 10
           and page.locator('#ownReact .reacts .sbar').count() == 10 and page.locator('#ownReact details.more .react').count() == (own - 10 if page.evaluate("JSON.parse(document.getElementById('d-own').textContent).analysed") else 0), own)
     check('number tables are folded but counted', not page.locator('#ownTable').is_visible() and page.locator('#own details.fold summary').inner_text().count('행') == 2)
@@ -226,6 +238,8 @@ with sync_playwright() as p:
     r = b.new_context(viewport={'width': 1440, 'height': 900}, reduced_motion='reduce').new_page(); watch(r)
     r.goto(BASE + 'trend.html'); r.wait_for_timeout(500)
     check('reduced motion shows the final numbers at once', r.locator('#heroTitle .num').first.inner_text() not in ('+0.0%', ''))
+    r.goto(BASE + 'competition.html'); r.wait_for_timeout(500)
+    check('reduced motion: bars are full at once, without waiting to be scrolled into view', r.evaluate("[...document.querySelectorAll('#groupInsight .kb-track i')].every(i => getComputedStyle(i).transform === 'none')"))
     b.close()
 
 check('no console errors', not errors, errors[:3])

@@ -119,7 +119,7 @@ function lineChart(box, series, days, animate) {
     let d = '', on = false; x.values.forEach((v, j) => { if (v == null) { on = false; return; } d += (on ? 'L' : 'M') + X(j).toFixed(1) + ' ' + Y(v).toFixed(1); on = true; });
     const p = svg('path', {d, class: 'ln' + (x.focus ? ' focus' : ''), 'data-key': x.key}); s.append(p);
     if (!x.focus) continue;
-    if (animate && motion) { p.style.setProperty('--len', Math.ceil(p.getTotalLength())); p.style.animationDuration = '.7s'; p.classList.add('draw'); }
+    if (animate && motion) { if (window.Fx) Fx.draw([p], {duration: 800}); else { p.style.setProperty('--len', Math.ceil(p.getTotalLength())); p.style.animationDuration = '.7s'; p.classList.add('draw'); } }   // Anime.js
     let j = x.values.length - 1; while (j > 0 && x.values[j] == null) j--;
     if (x.values[j] != null) { const t = svg('text', {x: X(j) + 8, y: Y(x.values[j]) + 4, class: 'lbl'}); t.textContent = x.label; s.append(t); }
     if (days.length <= 14) x.values.forEach((v, k) => { if (v != null) s.append(svg('circle', {cx: X(k), cy: Y(v), r: 3, fill: '#1D5FD6'})); });
@@ -139,6 +139,7 @@ function lineChart(box, series, days, animate) {
 function countUp(node, to, fixed, signed) {
   const text = v => signed ? (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(fixed) + '%' : v.toFixed(fixed);
   if (!motion) { node.textContent = text(to); return; }
+  if (window.Fx) { Fx.count(node, to, text); return; }   // Motion
   const t0 = performance.now(), d = 1100; const step = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); node.textContent = text(to * e); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step);
 }
 /* Live open-market release: embedded copy first; this machine's server may have a newer one. The public
@@ -268,8 +269,17 @@ function trendPage() {
     items.push(note('SCM: 공식몰 재고 표시만 확인 가능', (own.length ? own[0].day + ' 관측에서 닥터멜락신 모니터링 상품 ' + own.length + '개 중 품절 표시 ' + out.length + '개입니다. ' : '') + '실제 재고 수량과 물류 현황은 공개 페이지로 알 수 없어, 사내 재고·주문 데이터를 연결해야 판단할 수 있습니다.', 'warn'));
     $('signalList').replaceChildren(...items);
   }
+  // Kokonut UI metric card: the five ingredients added up per day, with the period switch. Needs two of the longest period.
+  function interest() {
+    const topics = Object.keys(labels), by = {};
+    for (const r of data.ingredient_daily) (by[r.day] ||= {})[r.topic] = r.views;
+    const days = Object.keys(by).sort().filter(d => topics.every(t => by[d][t] != null)), ok = !!window.Islands && days.length >= 60;
+    $('interestRow').hidden = !ok; if (!ok) return;
+    Islands.interestCard($('interestCard'), {label: '성분 문서 조회', segments: topics.map(tr), data: days.map(d => ({date: d, parts: topics.map(t => by[d][t])})), periods: [7, 14, 30], defaultPeriod: 7});
+  }
   function render() {
     if (data.topics) labels = data.topics;
+    interest();
     hero(); if (!focusTopic || !labels[focusTopic]) { const m = movers(); focusTopic = m[0] ? m[0].topic : Object.keys(labels)[0]; }
     opt('topic', [['', '전체 성분'], ...Object.entries(labels)]); if (!$('to').value) setDates(); trend(false); topicTable(); signals();
     header({collected_at: Object.values(data.operations).map(v => v.fetched_at).sort().at(-1), published_at: data.published_at});
@@ -328,6 +338,7 @@ function competitionPage() {
     });
     const grid = el('div', undefined, 'kgrid'); grid.append(...blocks);
     $('groupInsight').replaceChildren(...(blocks.length ? [grid] : []));
+    if (window.Fx) Fx.growOnView(grid, grid.querySelectorAll('.kb-track i'));   // Motion inView + Anime.js stagger
   }
   ownStore(false); groups();
   document.querySelectorAll('[data-allcsv]').forEach(b => b.addEventListener('click', () => ownAllDaysCsv(data)));
@@ -430,6 +441,14 @@ function reviewsPage() {
       metric('모니터링 상품 확보율', cover == null ? '—' : pct(cover, 0), cover == null ? '게시판 표시 수 확인 전' : '게시판 표시 ' + fmt(o.monitored_board_total) + '건 중 ' + fmt(o.monitored_kept) + '건', cover != null && cover >= 0.95 ? 'real' : 'pending', 'sm'),
       metric('AI 분석 완료', fmt(o.analysed) + '/' + fmt(o.with_text) + '건', '대기 ' + fmt(o.waiting) + '건, 누적 비용 ' + usd(o.cost_usd), o.waiting ? 'pending' : 'real', 'sm'),
       metric('사람 검토 대기', fmt(q.n) + '건', q.n ? Object.entries(q.reasons).map(([k, v]) => k + ' ' + v).join(', ') : o.analysed ? '별점과 반대로 읽은 리뷰 없음' : 'AI 분석 뒤에 셉니다', q.n || !o.analysed ? 'pending' : 'real', 'sm'));
+    // Bklit UI ring chart: one ring per sentiment, filled by its share of the analysed reviews.
+    const sent = o.sentiments || {}, ring = [['긍정', 'var(--accent-mark)'], ['중립', '#A3A3A3'], ['복합', 'var(--violet)'], ['부정', 'var(--coral)']].map(([label, color]) => ({label, color, value: sent[label] || 0}));
+    $('ownRingBlock').hidden = !o.analysed;
+    if (o.analysed) {
+      $('ownRing').setAttribute('aria-label', 'AI 분석 ' + fmt(o.analysed) + '건 중 ' + ring.map(x => x.label + ' ' + fmt(x.value) + '건').join(', '));
+      $('ownRingLegend').replaceChildren(...ring.map(x => { const li = el('li'), i = el('i'); i.style.background = x.color; li.append(i, el('span', x.label), el('b', fmt(x.value) + '건'), el('small', Math.round(100 * x.value / o.analysed) + '%')); return li; }));
+      if (window.Islands) Islands.sentimentRing($('ownRing'), {items: ring, total: o.analysed, label: '분석한 리뷰'});
+    }
     const notes = [], partial = o.groups.filter(g => g.monitored && g.board_total > g.kept), k = o.korean_check, last = (o.runs || []).at(-1);
     if (o.health) notes.push(note('마지막 리뷰 수집이 실패해 이전 결과를 보여 줍니다', short(o.health.checked_at) + ' 실행: ' + o.health.error, 'bad'));
     const worst = o.groups.filter(g => g.analysed).flatMap(g => g.topics.map(t => ({g, t}))).sort((a, b) => b.t.negative - a.t.negative)[0];

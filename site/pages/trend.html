@@ -17,6 +17,14 @@
 <section class="sec" id="ingredients" aria-labelledby="h-ingredients">
   <div class="sec-head"><h2 id="h-ingredients">제품 성분 정보 탐색</h2><span class="st real">실제 공개 데이터</span><div class="tools"><button class="ghost" type="button" data-copy="ingredients">링크 복사</button></div></div>
   <p class="sub">영어 위키백과 성분 문서 조회이며, 닥터멜락신 모니터링 상품 이름에 들어간 성분 5개를 봅니다. 터메릭(강황)과 칼슘 문서는 식품·건강 관심이, 트라넥삼산 문서는 의약품 관심이 함께 섞입니다. 위 칸은 성분마다 최근 7일과 직전 7일을 비교한 값이고, 누르면 그래프에서 그 성분을 강조합니다. 한국이나 일본 소비자의 검색이 아니라 성분에 대한 전반적인 관심 흐름을 보는 참고 지표입니다.</p>
+  <div class="interest-row" id="interestRow" hidden>
+    <div class="island interest" id="interestCard"></div>
+    <div class="interest-text">
+      <h3>다섯 성분을 합친 관심</h3>
+      <p class="fine">성분 5개의 문서 조회를 하루 단위로 더한 값입니다. 7일, 14일, 30일을 골라 바로 앞의 같은 기간과 비교하고, 점선은 직전 기간의 모양입니다. 그래프 위를 누르거나 끌면 그날이나 그 기간만 읽고, 아래 성분을 누르면 그 성분만 봅니다.</p>
+      <p class="fine">카드: Kokonut UI Metric Card</p>
+    </div>
+  </div>
   <div class="overview ings" id="legend" role="group" aria-label="성분별 최근 7일 변화, 누르면 그래프에서 강조"></div>
   <div class="filters">
     <label>기간<select id="range"><option value="7">최근 7일</option><option value="30" selected>최근 30일</option><option value="90">최근 90일</option><option value="custom">직접 선택</option></select></label>

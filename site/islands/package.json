@@ -1,0 +1,22 @@
+{
+  "name": "melaxin-insight-islands",
+  "private": true,
+  "description": "Builds site/assets/fx.js (Motion + Anime.js) and islands.js/css (Bklit UI ring chart, Kokonut UI metric card).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@number-flow/react": "0.6.2",
+    "@tailwindcss/cli": "4.3.5",
+    "animejs": "5.1.0",
+    "clsx": "2.1.1",
+    "d3-shape": "3.2.1",
+    "esbuild": "0.28.2",
+    "motion": "15.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.3",
+    "tailwindcss": "4.3.5"
+  }
+}

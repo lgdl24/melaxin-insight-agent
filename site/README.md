@@ -26,6 +26,19 @@
 
 공개 사이트는 main에 푸시하면 `.github/workflows/publish.yml`이 같은 명령으로 빌드해 GitHub Pages에 배포한다.
 
+움직임과 두 React 컴포넌트는 `islands/`에서 빌드해 `assets/`에 커밋한다. 사이트 빌드와 CI는 Node 패키지 없이 이 결과물만 쓴다.
+
+    cd site/islands && npm install && npm run build   # fx.js, islands.js, islands.css, vendor-licenses.txt
+
+| 라이브러리 | 쓰는 곳 |
+|---|---|
+| Motion | 성분 관심 첫 문구의 숫자 올라가기, 막대·미니 차트가 화면에 들어올 때를 감지(`inView`) |
+| Anime.js | 성분 추이 선 그리기, 시장 신호 미니 차트 선 그리기, 경쟁·가격 막대를 차례로 채우기 |
+| Bklit UI 링 차트 | 고객 리뷰: AI가 읽은 감성 비율(분석한 리뷰가 있을 때만) |
+| Kokonut UI Metric Card | 성분 관심: 다섯 성분 조회 합계를 7·14·30일로 바꿔 직전 기간과 비교 |
+
+Bklit UI와 Kokonut UI는 shadcn 방식대로 소스를 `islands/src/vendor`에 복사했고, 출처 커밋과 바꾼 점은 `VENDOR.md`에 있다. 모두 MIT이며 묶인 패키지의 라이선스 전문은 `assets/vendor-licenses.txt`다. 움직임 줄이기를 켠 사용자에게는 애니메이션 없이 최종 상태를 바로 보여 준다.
+
 서체는 페이지에 쓰인 글자만 추린 Pretendard(SIL OFL 1.1)다. 문구를 바꾸면 다시 추린다(fontTools, brotli 필요).
 
     python site/build.py --fonts <Pretendard ttf 폴더>

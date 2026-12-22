@@ -239,6 +239,16 @@ details.how[open] .body>div{animation:swap .28s var(--ease)}
 
 @media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:700px){.wrap{padding:0 16px}.top{position:static}.tabs{position:sticky;top:0}.fresh{display:none}.top-in{justify-content:space-between}.refresh{margin-left:0;padding:5px 12px}.mark small{display:none}html{scroll-padding-top:60px}.head{padding-top:28px}.rib{grid-template-columns:104px minmax(0,1fr) 62px;gap:8px;padding:6px 8px}.rib .nm{font-size:13px}.tabs{gap:0;padding:0 6px}.tabs a{padding:12px 10px 13px;font-size:14px}.tabs a[aria-current="page"]::after{left:10px;right:10px}.chart{height:230px}.figs{grid-template-columns:1fr 1fr}.fig{border-right:0;margin-right:0;padding:12px 12px 12px 0;border-bottom:1px solid var(--rule)}.fig:nth-last-child(-n+2){border-bottom:0}.sec{padding-top:34px;margin-top:30px}.div-row,.div-axis{grid-template-columns:96px minmax(0,1fr) 60px;gap:10px}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* React islands: Bklit UI ring chart (reviews) and Kokonut UI metric card (ingredients) */
+.ring-block{display:grid;grid-template-columns:232px minmax(0,1fr);gap:28px;align-items:center;margin:22px 0 6px;padding:18px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.island.ringbox{width:232px;height:232px}
+.ring-legend{list-style:none;margin:10px 0;padding:0;display:grid;gap:6px;max-width:360px}
+.ring-legend li{display:grid;grid-template-columns:10px 1fr auto 40px;gap:10px;align-items:center;font-size:14px}
+.ring-legend i{width:10px;height:10px;border-radius:50%}
+.ring-legend small{color:var(--muted);text-align:right}
+.interest-row{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px;align-items:start;margin:18px 0 22px}
+.island.interest{min-width:0}
+@media(max-width:720px){.ring-block,.interest-row{grid-template-columns:1fr}.island.ringbox{margin:0 auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.draw,.wait{stroke-dasharray:none;stroke-dashoffset:0}.pop,.hold{opacity:1}.bars .fill{transform:scaleX(var(--w))}.div-bars:not(.in) .div-bar{transform:none}}
 .cols.rev{grid-template-columns:minmax(240px,1fr) minmax(0,2.2fr)}
 .cols.even{grid-template-columns:1fr 1fr}
@@ -393,7 +403,7 @@ details.more[open]>summary{color:var(--ink-2)}
 .kb-row .nm{font-size:13.5px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kb-row.own .nm{color:var(--ink);font-weight:600}
 .kb-track{height:10px;border-radius:3px;background:var(--wash);overflow:hidden}
-.kb-track i{display:block;height:100%;border-radius:3px;background:var(--context)}
+.kb-track i{display:block;height:100%;border-radius:3px;background:var(--context);transform-origin:left}
 .kb-row.own .kb-track i{background:var(--accent-mark)}
 .kb-row .v{text-align:right;font-size:13.5px;font-variant-numeric:tabular-nums}
 .kb-row.own .v{font-weight:600}

@@ -12,7 +12,7 @@ try{for(const line of fs.readFileSync(SECRETS,'utf8').split(/\r?\n/)){const m=li
 // The site is seven static pages plus shared assets, built by site/build.py into dist/site.
 const SITE=path.join(ROOT,'dist','site');
 const MIME={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.woff2':'font/woff2','.txt':'text/plain; charset=utf-8'};
-const sitePath=p=>{if(p==='/')p='/index.html';if(!/^\/(?:[a-z-]+\.html|assets\/(?:site\.(?:css|js)|review-import\.js|strategy-ui\.js|fonts\/[a-zA-Z0-9.-]+\.(?:woff2|txt)))$/.test(p))return null;const f=path.join(SITE,p);return fs.existsSync(f)?f:null;};
+const sitePath=p=>{if(p==='/')p='/index.html';if(!/^\/(?:[a-z-]+\.html|assets\/(?:site\.(?:css|js)|review-import\.js|strategy-ui\.js|fx\.js|islands\.(?:js|css)|vendor-licenses\.txt|fonts\/[a-zA-Z0-9.-]+\.(?:woff2|txt)))$/.test(p))return null;const f=path.join(SITE,p);return fs.existsSync(f)?f:null;};
 const headers={'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'",'Cache-Control':'no-store'};
 // Refresh button: runs the same collector and dbt build as the scheduled job, on this machine only.
 // One run at a time, at least 60 s apart, same-origin requests from a loopback host only.

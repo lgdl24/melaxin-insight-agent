@@ -153,16 +153,23 @@ def decisions(path):
     return out
 
 
+ISLAND_PAGES = {'trend', 'reviews'}
+
+
 def shell(current, title, body, data):
     cur = ' aria-current="page"'
     tabs = ''.join(f'<a href="./{f}"{cur if k == current else ""}>{label}</a>' for f, k, label, _ in PAGES)
     blobs = ''.join(f'<script type="application/json" id="{k}">{esc(v)}</script>' for k, v in data.items())
+    # React islands (Bklit UI ring chart, Kokonut UI metric card) load only on the two pages that use them.
+    island = current in ISLAND_PAGES
+    islands_css = '<link rel="stylesheet" href="./assets/islands.css">' if island else ''
+    islands_js = '<script src="./assets/islands.js" defer></script>' if island else ''
     return f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#FFFFFF"><meta name="referrer" content="no-referrer">
 <title>{title} | Melaxin Insight</title>
 <link rel="preload" href="./assets/fonts/pretendard-600.subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/site.css"><script src="./assets/site.js" defer></script><script src="./assets/review-import.js" defer></script><script src="./assets/strategy-ui.js" defer></script></head>
+<link rel="stylesheet" href="./assets/site.css">{islands_css}<script src="./assets/fx.js" defer></script>{islands_js}<script src="./assets/site.js" defer></script><script src="./assets/review-import.js" defer></script><script src="./assets/strategy-ui.js" defer></script></head>
 <body data-page="{current}"><a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="wrap top-in"><a class="mark" href="./index.html">Melaxin Insight<small>퍼포먼스 마케팅 모니터링 에이전트</small></a><p class="fresh" id="freshness"></p><button class="refresh" id="refreshBtn" type="button" aria-describedby="refreshNote">최신화</button></div><p class="visually-hidden" id="refreshNote">공개 원천에서 새로 수집하고 검증한 뒤 화면을 갱신합니다. 이 컴퓨터의 서버에서만 동작합니다.</p>
 <nav class="wrap tabs" aria-label="페이지">{tabs}</nav></header>
@@ -170,7 +177,7 @@ def shell(current, title, body, data):
 {body}
 </main>
 <footer class="wrap foot"><p>개인 포트폴리오이며 닥터멜락신·브랜드501·에이피알의 공식 사이트가 아닙니다. 공개 데이터, 승인 대기 데이터, 합성 데이터를 각각 다른 표식으로 구분합니다.</p>
-<p>제작 이규동 · 서체 Pretendard (SIL OFL 1.1)</p></footer>
+<p>제작 이규동 · 서체 Pretendard (SIL OFL 1.1) · 움직임 Motion, Anime.js · 컴포넌트 Bklit UI, Kokonut UI (<a href="./assets/vendor-licenses.txt">MIT 라이선스</a>)</p></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 {blobs}
 </body></html>
@@ -185,7 +192,7 @@ def build(out, bi_path, release_path):
     out = Path(out)
     data = load(bi_path, release_path)
     (out / 'assets/fonts').mkdir(parents=True, exist_ok=True)
-    for name in ('site.css','site.js','review-import.js','strategy-ui.js'):
+    for name in ('site.css','site.js','review-import.js','strategy-ui.js','fx.js','islands.js','islands.css','vendor-licenses.txt'):
         shutil.copyfile(HERE / 'assets' / name, out / 'assets' / name)
     for f in (HERE / 'assets/fonts').iterdir():
         shutil.copyfile(f, out / 'assets/fonts' / f.name)
