@@ -1,15 +1,15 @@
 {
   "origin": "OPEN_STRATEGY_SIGNALS",
   "scope": "DR_MELAXIN",
-  "checked_at": "2026-12-24T01:30:34.977259+00:00",
+  "checked_at": "2026-12-25T01:23:04.521070+00:00",
   "series": {
     "wiki/Kojic_acid": {
       "provider": "WIKIMEDIA",
       "target": "Kojic_acid",
       "status": "OK",
-      "checked_at": "2026-12-24T01:30:35.132086+00:00",
-      "last_success_at": "2026-12-24T01:30:35.132093+00:00",
-      "through": "2026-12-22",
+      "checked_at": "2026-12-25T01:23:04.735922+00:00",
+      "last_success_at": "2026-12-25T01:23:04.735930+00:00",
+      "through": "2026-12-23",
       "rows": [
         {
           "day": "2026-11-21",
@@ -138,22 +138,26 @@
         {
           "day": "2026-12-22",
           "value": 74
+        },
+        {
+          "day": "2026-12-23",
+          "value": 58
         }
       ],
       "week": {
-        "current": 389,
-        "prior": 360,
-        "change": 29,
-        "change_pct": 8.1
+        "current": 395,
+        "prior": 375,
+        "change": 20,
+        "change_pct": 5.3
       }
     },
     "wiki/Turmeric": {
       "provider": "WIKIMEDIA",
       "target": "Turmeric",
       "status": "OK",
-      "checked_at": "2026-12-24T01:30:36.153969+00:00",
-      "last_success_at": "2026-12-24T01:30:36.153977+00:00",
-      "through": "2026-12-22",
+      "checked_at": "2026-12-25T01:23:05.771884+00:00",
+      "last_success_at": "2026-12-25T01:23:05.771893+00:00",
+      "through": "2026-12-23",
       "rows": [
         {
           "day": "2026-11-21",
@@ -282,12 +286,16 @@
         {
           "day": "2026-12-22",
           "value": 631
+        },
+        {
+          "day": "2026-12-23",
+          "value": 616
         }
       ],
       "week": {
-        "current": 4215,
-        "prior": 4569,
-        "change": -354,
+        "current": 4202,
+        "prior": 4554,
+        "change": -352,
         "change_pct": -7.7
       }
     },
@@ -295,9 +303,9 @@
       "provider": "WIKIMEDIA",
       "target": "Tranexamic_acid",
       "status": "OK",
-      "checked_at": "2026-12-24T01:30:37.179563+00:00",
-      "last_success_at": "2026-12-24T01:30:37.179572+00:00",
-      "through": "2026-12-22",
+      "checked_at": "2026-12-25T01:23:06.816337+00:00",
+      "last_success_at": "2026-12-25T01:23:06.816346+00:00",
+      "through": "2026-12-23",
       "rows": [
         {
           "day": "2026-11-21",
@@ -426,22 +434,26 @@
         {
           "day": "2026-12-22",
           "value": 517
+        },
+        {
+          "day": "2026-12-23",
+          "value": 479
         }
       ],
       "week": {
-        "current": 3356,
-        "prior": 3316,
-        "change": 40,
-        "change_pct": 1.2
+        "current": 3264,
+        "prior": 3448,
+        "change": -184,
+        "change_pct": -5.3
       }
     },
     "wiki/Calcium": {
       "provider": "WIKIMEDIA",
       "target": "Calcium",
       "status": "OK",
-      "checked_at": "2026-12-24T01:30:38.206225+00:00",
-      "last_success_at": "2026-12-24T01:30:38.206234+00:00",
-      "through": "2026-12-22",
+      "checked_at": "2026-12-25T01:23:07.874882+00:00",
+      "last_success_at": "2026-12-25T01:23:07.874890+00:00",
+      "through": "2026-12-23",
       "rows": [
         {
           "day": "2026-11-21",
@@ -570,22 +582,26 @@
         {
           "day": "2026-12-22",
           "value": 438
+        },
+        {
+          "day": "2026-12-23",
+          "value": 369
         }
       ],
       "week": {
-        "current": 3330,
-        "prior": 3664,
-        "change": -334,
-        "change_pct": -9.1
+        "current": 3043,
+        "prior": 3698,
+        "change": -655,
+        "change_pct": -17.7
       }
     },
     "wiki/Polydeoxyribonucleotide": {
       "provider": "WIKIMEDIA",
       "target": "Polydeoxyribonucleotide",
       "status": "OK",
-      "checked_at": "2026-12-24T01:30:39.229752+00:00",
-      "last_success_at": "2026-12-24T01:30:39.229760+00:00",
-      "through": "2026-12-22",
+      "checked_at": "2026-12-25T01:23:08.918513+00:00",
+      "last_success_at": "2026-12-25T01:23:08.918546+00:00",
+      "through": "2026-12-23",
       "rows": [
         {
           "day": "2026-11-21",
@@ -714,19 +730,23 @@
         {
           "day": "2026-12-22",
           "value": 106
+        },
+        {
+          "day": "2026-12-23",
+          "value": 124
         }
       ],
       "week": {
-        "current": 826,
-        "prior": 825,
-        "change": 1,
-        "change_pct": 0.1
+        "current": 842,
+        "prior": 793,
+        "change": 49,
+        "change_pct": 6.2
       }
     },
     "news/US": {
       "provider": "GDELT",
       "target": "US",
-      "checked_at": "2026-12-24T01:30:40.229891+00:00",
+      "checked_at": "2026-12-25T01:23:09.918646+00:00",
       "last_success_at": null,
       "rows": [],
       "week": null,
@@ -736,7 +756,7 @@
     "news/GB": {
       "provider": "GDELT",
       "target": "GB",
-      "checked_at": "2026-12-24T01:31:01.942968+00:00",
+      "checked_at": "2026-12-25T01:23:28.033617+00:00",
       "last_success_at": null,
       "rows": [],
       "week": null,
@@ -746,7 +766,7 @@
     "news/KR": {
       "provider": "GDELT",
       "target": "KR",
-      "checked_at": "2026-12-24T01:31:01.943011+00:00",
+      "checked_at": "2026-12-25T01:23:28.033656+00:00",
       "last_success_at": null,
       "rows": [],
       "week": null,
